@@ -44178,5 +44178,75 @@
     "url": "https://github.com/felipebasurto/caliza",
     "cover": "https://avatars.githubusercontent.com/u/62935664?v=4",
     "description": "Native PlayStation 2 emulator for PS4, ported from PCSX2."
+  },
+  {
+    "name": "lichii-switch-2-emulator",
+    "slug": "lichii-switch-2-emulator",
+    "creator": "alarabymohamed007-png",
+    "version": "...",
+    "console": "Nintendo Switch",
+    "url": "https://github.com/alarabymohamed007-png/lichii-switch-2-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/278383452?v=4",
+    "description": "Lichii Switch 2 Emulator: Windows-Compatible Console Emulation"
+  },
+  {
+    "name": "yuzu-switch-emulator-tutorial",
+    "slug": "yuzu-switch-emulator-tutorial",
+    "creator": "eduquisehuayra-collab",
+    "version": "...",
+    "console": "Nintendo Switch",
+    "url": "https://github.com/eduquisehuayra-collab/yuzu-switch-emulator-tutorial",
+    "cover": "https://avatars.githubusercontent.com/u/271251425?v=4",
+    "description": "Yuzu Switch Emulator Tutorial: Setup, Graphics Optimization, and Firmware Management Guide"
+  },
+  {
+    "name": "anka-switch-2-emulator",
+    "slug": "anka-switch-2-emulator",
+    "creator": "Abazerin",
+    "version": "...",
+    "console": "Nintendo Switch",
+    "url": "https://github.com/Abazerin/anka-switch-2-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/88947454?v=4",
+    "description": "Anka: Windows-Based Switch 2 Emulation Engine with Modular Runtime Architecture"
+  },
+  {
+    "name": "yuzu-emulator-enhancer",
+    "slug": "yuzu-emulator-enhancer",
+    "creator": "aryan2371",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/aryan2371/yuzu-emulator-enhancer",
+    "cover": "https://avatars.githubusercontent.com/u/224046990?v=4",
+    "description": "Yuzu Emulator Enhancer: Smoother Switch Play on PC"
+  },
+  {
+    "name": "playerbots-personal-loot-mod",
+    "slug": "playerbots-personal-loot-mod",
+    "creator": "samuel1-max369",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/samuel1-max369/playerbots-personal-loot-mod",
+    "cover": "https://avatars.githubusercontent.com/u/239518561?v=4",
+    "description": "Playerbots Personal Loot Mod - Independent Loot, Gold, and Durable Recovery for AzerothCore"
+  },
+  {
+    "name": "playdb-launcher",
+    "slug": "playdb-launcher",
+    "creator": "kasa28dz",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/kasa28dz/playdb-launcher",
+    "cover": "https://avatars.githubusercontent.com/u/134271500?v=4",
+    "description": "playDB Launcher: Local Loopback Server Architecture for Verified Online Checks"
+  },
+  {
+    "name": "IDEmu",
+    "slug": "idemu",
+    "creator": "herrbimmer",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/herrbimmer/IDEmu",
+    "cover": "https://avatars.githubusercontent.com/u/121591065?v=4",
+    "description": "BMW iDrive 4/5/6/7/8 head-unit emulator for macOS (QEMU, web UI, CAN/GPS, coding editor). PolyForm Noncommercial 1.0.0"
   }
 ]
