@@ -44248,5 +44248,55 @@
     "url": "https://github.com/herrbimmer/IDEmu",
     "cover": "https://avatars.githubusercontent.com/u/121591065?v=4",
     "description": "BMW iDrive 4/5/6/7/8 head-unit emulator for macOS (QEMU, web UI, CAN/GPS, coding editor). PolyForm Noncommercial 1.0.0"
+  },
+  {
+    "name": "lemus",
+    "slug": "lemus",
+    "creator": "lemus-dev",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/lemus-dev/lemus",
+    "cover": "https://avatars.githubusercontent.com/u/341052219?v=4",
+    "description": "A MAME-style emulator for legacy music equipment, as AU/VST3 plugins. First machine: the Roland TB-303 (ro-mono-303)."
+  },
+  {
+    "name": "121GW-Open-Firmware",
+    "slug": "121gw-open-firmware",
+    "creator": "zombu4",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/zombu4/121GW-Open-Firmware",
+    "cover": "https://avatars.githubusercontent.com/u/227538759?v=4",
+    "description": "Open replacement firmware for the EEVblog 121GW multimeter in hand-written Thumb-2 assembly, with a full emulator"
+  },
+  {
+    "name": "Roblox-PC-Emulator-Boost-2026",
+    "slug": "roblox-pc-emulator-boost-2026",
+    "creator": "ForceLieutenantFly",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/ForceLieutenantFly/Roblox-PC-Emulator-Boost-2026",
+    "cover": "https://avatars.githubusercontent.com/u/360496062?v=4",
+    "description": "Roblox PC Emulator Boost — Roblox PC Emulator Boost — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use."
+  },
+  {
+    "name": "uvk1-app-bench",
+    "slug": "uvk1-app-bench",
+    "creator": "dobrishinov",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/dobrishinov/uvk1-app-bench",
+    "cover": "https://avatars.githubusercontent.com/u/10928366?v=4",
+    "description": "Browser emulator for F4HWN overlay apps on the Quansheng UV-K1 / UV-K5 V3: runs the real firmware and .app files, several radios on one virtual air, with tests."
+  },
+  {
+    "name": "BSL.v58",
+    "slug": "bsl-v58",
+    "creator": "LkPrtctrd",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/LkPrtctrd/BSL.v58",
+    "cover": "https://avatars.githubusercontent.com/u/147986354?v=4",
+    "description": "C Sharp Brawl Stars server emulator for version 58"
   }
 ]
