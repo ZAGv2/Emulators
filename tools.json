@@ -44298,5 +44298,45 @@
     "url": "https://github.com/LkPrtctrd/BSL.v58",
     "cover": "https://avatars.githubusercontent.com/u/147986354?v=4",
     "description": "C Sharp Brawl Stars server emulator for version 58"
+  },
+  {
+    "name": "gamecube-webgpu",
+    "slug": "gamecube-webgpu",
+    "creator": "alishobeiri",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/alishobeiri/gamecube-webgpu",
+    "cover": "https://avatars.githubusercontent.com/u/18422723?v=4",
+    "description": "GameCube emulator in the browser: Dolphin core on WebAssembly with a WebGPU renderer"
+  },
+  {
+    "name": "gamecenter-ps2-bios",
+    "slug": "gamecenter-ps2-bios",
+    "creator": "2ez4gcx",
+    "version": "...",
+    "console": "PlayStation 2",
+    "url": "https://github.com/2ez4gcx/gamecenter-ps2-bios",
+    "cover": "https://avatars.githubusercontent.com/u/108074836?v=4",
+    "description": "Open-source, clean-room PS2 BIOS replacement for PCSX2 / LRPS2 libretro cores – no Sony code, play PS2 games without a BIOS dump"
+  },
+  {
+    "name": "gamecenter-ps2",
+    "slug": "gamecenter-ps2",
+    "creator": "2ez4gcx",
+    "version": "...",
+    "console": "PlayStation 2",
+    "url": "https://github.com/2ez4gcx/gamecenter-ps2",
+    "cover": "https://avatars.githubusercontent.com/u/108074836?v=4",
+    "description": "Fast PS2 emulator core for Android (libretro / RetroArch): LRPS2 (PCSX2) with Android patches, bundled with a from-scratch PS2 BIOS – no Sony BIOS needed"
+  },
+  {
+    "name": "PS2UniversalMod",
+    "slug": "ps2universalmod",
+    "creator": "yutokure",
+    "version": "...",
+    "console": "PlayStation 2",
+    "url": "https://github.com/yutokure/PS2UniversalMod",
+    "cover": "https://avatars.githubusercontent.com/u/89917534?v=4",
+    "description": "Rediscover 13 Japanese PS2 games with modern camera controls! A Windows camera mod for PCSX2 featuring right-stick orbit camera, adjustable FOV, camera distance and Free Camera (FFX-2 only). Powered by PINE. Source code and docs only. No game data."
   }
 ]
