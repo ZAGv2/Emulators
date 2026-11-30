@@ -44338,5 +44338,15 @@
     "url": "https://github.com/yutokure/PS2UniversalMod",
     "cover": "https://avatars.githubusercontent.com/u/89917534?v=4",
     "description": "Rediscover 13 Japanese PS2 games with modern camera controls! A Windows camera mod for PCSX2 featuring right-stick orbit camera, adjustable FOV, camera distance and Free Camera (FFX-2 only). Powered by PINE. Source code and docs only. No game data."
+  },
+  {
+    "name": "nsp-box-emulator-x64",
+    "slug": "nsp-box-emulator-x64",
+    "creator": "syscall879",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/syscall879/nsp-box-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/357217634?v=4",
+    "description": "NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1)."
   }
 ]
