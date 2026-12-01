@@ -44738,5 +44738,175 @@
     "url": "https://github.com/rosebelyaev/fluent-terminal",
     "cover": "https://avatars.githubusercontent.com/u/359803821?v=4",
     "description": "Fluent Terminal: tabbed terminal emulator for Windows 10/11, with split panes, PowerShell and WSL profiles, customizable themes and acrylic transparency for developer command-line workflows."
+  },
+  {
+    "name": "anathema",
+    "slug": "anathema",
+    "creator": "riftaway7-code",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/riftaway7-code/anathema",
+    "cover": "https://avatars.githubusercontent.com/u/267466975?v=4",
+    "description": "Anathema boots Apple's native x86_64 macOS 27.2 kernel from our own UEFI loader. It doesn't use OpenCore or emulate ARM. It's the real kernel, running natively."
+  },
+  {
+    "name": "macintosh-mini",
+    "slug": "macintosh-mini",
+    "creator": "wr",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/wr/macintosh-mini",
+    "cover": "https://avatars.githubusercontent.com/u/884715?v=4",
+    "description": "Turn a Maclock into a fully-functional mini Macintosh, complete with sound, networking, and mouse/keyboard support."
+  },
+  {
+    "name": "ViceLauncher",
+    "slug": "vicelauncher",
+    "creator": "LuckyHead11",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/LuckyHead11/ViceLauncher",
+    "cover": "https://avatars.githubusercontent.com/u/93405290?v=4",
+    "description": "Launcher for the public GTA VI PC port projects tracked at portwatch-vi.xyz. Installs, builds and runs them against your own game copy in a separate workspace, with presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files."
+  },
+  {
+    "name": "Assistant-Project",
+    "slug": "assistant-project",
+    "creator": "Hazrat-Ali9",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Hazrat-Ali9/Assistant-Project",
+    "cover": "https://avatars.githubusercontent.com/u/122374893?v=4",
+    "description": " 🚂 A powerful 🚃 modular 🚄 Assistant 🚞 project ✈ designed to 🚢 emulate 🕍 human like 🚒 assistance across 🛼 tasks platforms 🚁 and domains 🚀 combining voice 🛸 chat scheduling ⛴ reminders and 🛩 smart integrations 🚖 into one 🛑 intelligent Calendar 🛫 integration smart 🚟 reminders and to 🛰 do tracking Speech to text to speech functionality"
+  },
+  {
+    "name": "aws-emulator-evaluation-suite",
+    "slug": "aws-emulator-evaluation-suite",
+    "creator": "aws",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/aws/aws-emulator-evaluation-suite",
+    "cover": "https://avatars.githubusercontent.com/u/2232217?v=4",
+    "description": "Evaluation Suite for AWS Emulator."
+  },
+  {
+    "name": "moonlight-vulkan-build",
+    "slug": "moonlight-vulkan-build",
+    "creator": "brewerazure15",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/brewerazure15/moonlight-vulkan-build",
+    "cover": "https://avatars.githubusercontent.com/u/357091909?v=4",
+    "description": "Moonlight Vulkan, Moonlight Vulkan Windows, Moonlight Vulkan, Moonlight"
+  },
+  {
+    "name": "dolphin-emulator-vulkan-build",
+    "slug": "dolphin-emulator-vulkan-build",
+    "creator": "marsh-cocoa",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/marsh-cocoa/dolphin-emulator-vulkan-build",
+    "cover": "https://avatars.githubusercontent.com/u/356824392?v=4",
+    "description": "Dolphin Emulator Vulkan, Dolphin Emulator Vulkan Windows, Dolphin Emulator Vulkan, Dolphin Emulator"
+  },
+  {
+    "name": "bottles-vulkan-build",
+    "slug": "bottles-vulkan-build",
+    "creator": "Vincenzob3512",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Vincenzob3512/bottles-vulkan-build",
+    "cover": "https://avatars.githubusercontent.com/u/356756895?v=4",
+    "description": "Bottles Vulkan, Bottles Vulkan Windows, Bottles Vulkan, Bottles"
+  },
+  {
+    "name": "Ink-boy",
+    "slug": "ink-boy",
+    "creator": "hellominecraft913-dev",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/hellominecraft913-dev/Ink-boy",
+    "cover": "https://avatars.githubusercontent.com/u/281180030?v=4",
+    "description": "A Crossink fork with GB/GBC emulation for the Xteink x4 pro"
+  },
+  {
+    "name": "need-for-speed-underground-browser",
+    "slug": "need-for-speed-underground-browser",
+    "creator": "Caliko06",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Caliko06/need-for-speed-underground-browser",
+    "cover": "https://avatars.githubusercontent.com/u/215410974?v=4",
+    "description": "Play Need for Speed Underground (2003) online in your browser at nfsu.cc: free, no download, no emulator. The PC game recompiled from x86 to WebAssembly."
+  },
+  {
+    "name": "bezgelor",
+    "slug": "bezgelor",
+    "creator": "jrimmer",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/jrimmer/bezgelor",
+    "cover": "https://avatars.githubusercontent.com/u/629?v=4",
+    "description": "A WildStar MMORPG server emulator written in Elixir"
+  },
+  {
+    "name": "FinalBurn-Neo-EX",
+    "slug": "finalburn-neo-ex",
+    "creator": "hazem-abdelghani",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/hazem-abdelghani/FinalBurn-Neo-EX",
+    "cover": "https://avatars.githubusercontent.com/u/88338175?v=4",
+    "description": "FinalBurn Neo EX a native Windows front end for the FinalBurn Neo arcade emulator"
+  },
+  {
+    "name": "bm800xl",
+    "slug": "bm800xl",
+    "creator": "tomsiw",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/tomsiw/bm800xl",
+    "cover": "https://avatars.githubusercontent.com/u/2276173?v=4",
+    "description": "Bare metal Atari 800XL (and the family) emulator (inspired by BMC64)"
+  },
+  {
+    "name": "brextreme-nx",
+    "slug": "brextreme-nx",
+    "creator": "xsaja",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/xsaja/brextreme-nx",
+    "cover": "https://avatars.githubusercontent.com/u/337701720?v=4",
+    "description": "Bloody Roar Extreme (Xbox) on the Nintendo Switch: statically recompiled from the original Xbox executable, no emulator. Bring your own copy of the game."
+  },
+  {
+    "name": "bonooru",
+    "slug": "bonooru",
+    "creator": "basteez",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/basteez/bonooru",
+    "cover": "https://avatars.githubusercontent.com/u/2451183?v=4",
+    "description": "Plays melodies on the in-game ocarina by emulating a wired Switch 2 controller (2x RP2040-Zero + Rust desktop app). Unofficial fan project."
+  },
+  {
+    "name": "bluetti-ups-emulator",
+    "slug": "bluetti-ups-emulator",
+    "creator": "Tscherno",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Tscherno/bluetti-ups-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/5594674?v=4",
+    "description": "Use BLUETTI power stations as network UPS (NUT, apcupsd, SNMP) – fully local, no cloud login"
+  },
+  {
+    "name": "BruceLeeRemake",
+    "slug": "bruceleeremake",
+    "creator": "flyingkingbee",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/flyingkingbee/BruceLeeRemake",
+    "cover": "https://avatars.githubusercontent.com/u/65036822?v=4",
+    "description": "A homage native remake of C64 Bruce Lee on Windows - no emulator used"
   }
 ]
