@@ -44348,5 +44348,395 @@
     "url": "https://github.com/syscall879/nsp-box-emulator-x64",
     "cover": "https://avatars.githubusercontent.com/u/357217634?v=4",
     "description": "NSP Box — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.3.1)."
+  },
+  {
+    "name": "windows-gamepad-xinput-emulator",
+    "slug": "windows-gamepad-xinput-emulator",
+    "creator": "elkar116",
+    "version": "...",
+    "console": "Windows",
+    "url": "https://github.com/elkar116/windows-gamepad-xinput-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/360265846?v=4",
+    "description": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput."
+  },
+  {
+    "name": "unified-game-library-launcher",
+    "slug": "unified-game-library-launcher",
+    "creator": "vigil-47",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/vigil-47/unified-game-library-launcher",
+    "cover": "https://avatars.githubusercontent.com/u/357877559?v=4",
+    "description": "Free open-source Windows game library manager and launcher for PC games, emulators, and gaming platforms."
+  },
+  {
+    "name": "steam-library-manager",
+    "slug": "steam-library-manager",
+    "creator": "zero3664",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/zero3664/steam-library-manager",
+    "cover": "https://avatars.githubusercontent.com/u/358024019?v=4",
+    "description": "Free Windows Steam ROM Manager for bulk importing emulator games, organizing non-Steam shortcuts and managing game artwork."
+  },
+  {
+    "name": "nsp-box-emulator-x64",
+    "slug": "nsp-box-emulator-x64",
+    "creator": "stonemillkeystone33",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/357019859?v=4",
+    "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator"
+  },
+  {
+    "name": "lossless-scaling-framegen",
+    "slug": "lossless-scaling-framegen",
+    "creator": "martinrustacean41",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/martinrustacean41/lossless-scaling-framegen",
+    "cover": "https://avatars.githubusercontent.com/u/357451885?v=4",
+    "description": "Lossless Scaling Framegen, Lossless Scaling Framegen Windows, Lossless Scaling Framegen, Lossless Scaling"
+  },
+  {
+    "name": "rikune",
+    "slug": "rikune",
+    "creator": "Last-emo-boy",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Last-emo-boy/rikune",
+    "cover": "https://avatars.githubusercontent.com/u/28626477?v=4",
+    "description": "Verified Reverse-Engineering Core Engine for AI Agents & Analysts — slice, decompile, micro-emulate, solve, and prove."
+  },
+  {
+    "name": "bluestacks-5-emulator-x64",
+    "slug": "bluestacks-5-emulator-x64",
+    "creator": "pebblelagoon45",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/pebblelagoon45/bluestacks-5-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/356725196?v=4",
+    "description": "Bluestacks 5 Emulator, Bluestacks 5 Emulator Windows, Bluestacks 5 Emulator, BlueStacks 5"
+  },
+  {
+    "name": "torzu-upscaler",
+    "slug": "torzu-upscaler",
+    "creator": "VanMoody70",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/VanMoody70/torzu-upscaler",
+    "cover": "https://avatars.githubusercontent.com/u/357231208?v=4",
+    "description": "Torzu Upscaler, Torzu Upscaler Windows, Torzu Upscaler, Torzu"
+  },
+  {
+    "name": "citra-emulator-x64",
+    "slug": "citra-emulator-x64",
+    "creator": "tart73",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/tart73/citra-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/356860274?v=4",
+    "description": "Citra Emulator, Citra Emulator Windows, Citra Emulator, Citra"
+  },
+  {
+    "name": "duckstation-vulkan-build",
+    "slug": "duckstation-vulkan-build",
+    "creator": "weston72",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/weston72/duckstation-vulkan-build",
+    "cover": "https://avatars.githubusercontent.com/u/357684479?v=4",
+    "description": "Duckstation Vulkan, Duckstation Vulkan Windows, Duckstation Vulkan, DuckStation"
+  },
+  {
+    "name": "simple64-upscaler",
+    "slug": "simple64-upscaler",
+    "creator": "SimonSnyder2190",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/SimonSnyder2190/simple64-upscaler",
+    "cover": "https://avatars.githubusercontent.com/u/356851126?v=4",
+    "description": "Simple64 Upscaler, Simple64 Upscaler Windows, Simple64 Upscaler, Simple64"
+  },
+  {
+    "name": "shadps4-upscaler",
+    "slug": "shadps4-upscaler",
+    "creator": "rPetty117",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/rPetty117/shadps4-upscaler",
+    "cover": "https://avatars.githubusercontent.com/u/357671002?v=4",
+    "description": "Shadps4 Upscaler, Shadps4 Upscaler Windows, Shadps4 Upscaler, shadPS4"
+  },
+  {
+    "name": "reshade-emulator-x64",
+    "slug": "reshade-emulator-x64",
+    "creator": "cursorjetty214",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/cursorjetty214/reshade-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/357022624?v=4",
+    "description": "ReShade, ReShade Download Free Windows x64, ReShade Crack Patch Activator Portable Pro Setup, Reshade Emulator"
+  },
+  {
+    "name": "project64-framegen",
+    "slug": "project64-framegen",
+    "creator": "envoythrottle",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/envoythrottle/project64-framegen",
+    "cover": "https://avatars.githubusercontent.com/u/357211050?v=4",
+    "description": "Project64 Framegen, Project64 Framegen Windows, Project64 Framegen, Project64"
+  },
+  {
+    "name": "optiscaler-upscaler",
+    "slug": "optiscaler-upscaler",
+    "creator": "brewerslip76243",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/brewerslip76243/optiscaler-upscaler",
+    "cover": "https://avatars.githubusercontent.com/u/357092128?v=4",
+    "description": "Optiscaler Upscaler, Optiscaler Upscaler Windows, Optiscaler Upscaler, OptiScaler"
+  },
+  {
+    "name": "winlator-framegen",
+    "slug": "winlator-framegen",
+    "creator": "Morris118",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Morris118/winlator-framegen",
+    "cover": "https://avatars.githubusercontent.com/u/357702149?v=4",
+    "description": "Winlator Framegen, Winlator Framegen Windows, Winlator Framegen, Winlator"
+  },
+  {
+    "name": "rpcs3-emulator-x64",
+    "slug": "rpcs3-emulator-x64",
+    "creator": "Dougherty46",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Dougherty46/rpcs3-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/357792046?v=4",
+    "description": "Rpcs3 Emulator, Rpcs3 Emulator Windows, Rpcs3 Emulator, RPCS3"
+  },
+  {
+    "name": "azahar-upscaler",
+    "slug": "azahar-upscaler",
+    "creator": "packetochre6541",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/packetochre6541/azahar-upscaler",
+    "cover": "https://avatars.githubusercontent.com/u/356848389?v=4",
+    "description": "Azahar Upscaler, Azahar Upscaler Windows, Azahar Upscaler, Azahar"
+  },
+  {
+    "name": "psoff-vulkan-build",
+    "slug": "psoff-vulkan-build",
+    "creator": "rampart42",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/rampart42/psoff-vulkan-build",
+    "cover": "https://avatars.githubusercontent.com/u/357718344?v=4",
+    "description": "Psoff Vulkan, Psoff Vulkan Windows, Psoff Vulkan, psOff"
+  },
+  {
+    "name": "xenia-manager-upscaler",
+    "slug": "xenia-manager-upscaler",
+    "creator": "shepherd59",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/shepherd59/xenia-manager-upscaler",
+    "cover": "https://avatars.githubusercontent.com/u/357465541?v=4",
+    "description": "Xenia Manager Upscaler, Xenia Manager Upscaler Windows, Xenia Manager Upscaler, Xenia Manager"
+  },
+  {
+    "name": "pcsx2-framegen",
+    "slug": "pcsx2-framegen",
+    "creator": "kubectl3693",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/kubectl3693/pcsx2-framegen",
+    "cover": "https://avatars.githubusercontent.com/u/357252368?v=4",
+    "description": "Pcsx2 Framegen, Pcsx2 Framegen Windows, Pcsx2 Framegen, PCSX2"
+  },
+  {
+    "name": "fpps4-emulator-x64",
+    "slug": "fpps4-emulator-x64",
+    "creator": "pine-hollow",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/pine-hollow/fpps4-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/356927409?v=4",
+    "description": "Fpps4 Emulator, Fpps4 Emulator Windows, Fpps4 Emulator, FPPS4"
+  },
+  {
+    "name": "yuzu-upscaler",
+    "slug": "yuzu-upscaler",
+    "creator": "fredrickpittman21",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/fredrickpittman21/yuzu-upscaler",
+    "cover": "https://avatars.githubusercontent.com/u/357477009?v=4",
+    "description": "Yuzu Upscaler, Yuzu Upscaler Windows, Yuzu Upscaler, Yuzu"
+  },
+  {
+    "name": "eden-emulator-x64",
+    "slug": "eden-emulator-x64",
+    "creator": "lumen-honey",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/lumen-honey/eden-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/357078513?v=4",
+    "description": "Eden Emulator, Eden Emulator Windows, Eden Emulator, Eden"
+  },
+  {
+    "name": "dlssg-to-fsr3-emulator-x64",
+    "slug": "dlssg-to-fsr3-emulator-x64",
+    "creator": "janicejohnston",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/janicejohnston/dlssg-to-fsr3-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/357788108?v=4",
+    "description": "DLSSG-to-FSR3 Dlssg To Fsr3 Emulator, Dlssg To Fsr3 Emulator, DLSSG-to-FSR3, Dlssg To Fsr3 Emulator"
+  },
+  {
+    "name": "ryujinx-framegen",
+    "slug": "ryujinx-framegen",
+    "creator": "siphostark59",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/siphostark59/ryujinx-framegen",
+    "cover": "https://avatars.githubusercontent.com/u/356879558?v=4",
+    "description": "Ryujinx Framegen, Ryujinx Framegen Windows, Ryujinx Framegen, Ryujinx"
+  },
+  {
+    "name": "android-x86-emulator-x64",
+    "slug": "android-x86-emulator-x64",
+    "creator": "cooper2183",
+    "version": "...",
+    "console": "Android",
+    "url": "https://github.com/cooper2183/android-x86-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/357016108?v=4",
+    "description": "Android-x86, Android-x86 Download Free Windows x64, Android-x86 Pro Portable Setup Studio Edition, Android X86 Emulator"
+  },
+  {
+    "name": "portproton-vulkan-build",
+    "slug": "portproton-vulkan-build",
+    "creator": "graph94",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/graph94/portproton-vulkan-build",
+    "cover": "https://avatars.githubusercontent.com/u/357660797?v=4",
+    "description": "Portproton Vulkan, Portproton Vulkan Windows, Portproton Vulkan, PortProton"
+  },
+  {
+    "name": "suyu-framegen",
+    "slug": "suyu-framegen",
+    "creator": "selinpalmer4781",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/selinpalmer4781/suyu-framegen",
+    "cover": "https://avatars.githubusercontent.com/u/357210246?v=4",
+    "description": "Suyu Framegen, Suyu Framegen Windows, Suyu Framegen, Suyu"
+  },
+  {
+    "name": "citron-vulkan-build",
+    "slug": "citron-vulkan-build",
+    "creator": "pieforge46",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/pieforge46/citron-vulkan-build",
+    "cover": "https://avatars.githubusercontent.com/u/357031042?v=4",
+    "description": "Citron Vulkan, Citron Vulkan Windows, Citron Vulkan, Citron"
+  },
+  {
+    "name": "xemu-emulator-x64",
+    "slug": "xemu-emulator-x64",
+    "creator": "parsons1439",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/parsons1439/xemu-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/357528650?v=4",
+    "description": "Xemu Emulator, Xemu Emulator Windows, Xemu Emulator, xemu"
+  },
+  {
+    "name": "cmder",
+    "slug": "cmder",
+    "creator": "Saurabh-digital",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Saurabh-digital/cmder",
+    "cover": "https://avatars.githubusercontent.com/u/359918233?v=4",
+    "description": "Cmder: portable console emulator for Windows 10/11, with tabbed terminals, split panes, Clink powered bash-style completion and Quake-style dropdown hotkey for developers and sysadmins."
+  },
+  {
+    "name": "sudachi-emulator-x64",
+    "slug": "sudachi-emulator-x64",
+    "creator": "HankOakley",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/HankOakley/sudachi-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/357552709?v=4",
+    "description": "Sudachi Emulator, Sudachi Emulator Windows, Sudachi Emulator, Sudachi"
+  },
+  {
+    "name": "scummvm-emulator-x64",
+    "slug": "scummvm-emulator-x64",
+    "creator": "verandacrimson",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/verandacrimson/scummvm-emulator-x64",
+    "cover": "https://avatars.githubusercontent.com/u/356743874?v=4",
+    "description": "Scummvm Emulator, Scummvm Emulator Windows, Scummvm Emulator, ScummVM"
+  },
+  {
+    "name": "wezterm",
+    "slug": "wezterm",
+    "creator": "Robert-azevedo-44",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Robert-azevedo-44/wezterm",
+    "cover": "https://avatars.githubusercontent.com/u/359827278?v=4",
+    "description": "Wezterm: GPU-accelerated terminal emulator for Windows 10/11, with split panes, tabbed workspaces, ligature font support and Lua scripting for developers and system administrators."
+  },
+  {
+    "name": "lime3ds-vulkan-build",
+    "slug": "lime3ds-vulkan-build",
+    "creator": "FemiCassidy",
+    "version": "...",
+    "console": "Nintendo 3DS",
+    "url": "https://github.com/FemiCassidy/lime3ds-vulkan-build",
+    "cover": "https://avatars.githubusercontent.com/u/357210752?v=4",
+    "description": "Lime3Ds Vulkan, Lime3Ds Vulkan Windows, Lime3Ds Vulkan, Lime3DS"
+  },
+  {
+    "name": "ldplayer-9-upscaler",
+    "slug": "ldplayer-9-upscaler",
+    "creator": "reefcopper",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/reefcopper/ldplayer-9-upscaler",
+    "cover": "https://avatars.githubusercontent.com/u/356918541?v=4",
+    "description": "Ldplayer 9 Upscaler, Ldplayer 9 Upscaler Windows, Ldplayer 9 Upscaler, LDPlayer 9"
+  },
+  {
+    "name": "steam-deck-tools",
+    "slug": "steam-deck-tools",
+    "creator": "sdkdere1999",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/sdkdere1999/steam-deck-tools",
+    "cover": "https://avatars.githubusercontent.com/u/362090626?v=4",
+    "description": "Steam Deck Tools for Windows 10/11. Controls Steam Deck fan speed, TDP and GPU clocks, remaps controller buttons and emulates keyboard and mouse input while gaming on handheld hardware."
+  },
+  {
+    "name": "fluent-terminal",
+    "slug": "fluent-terminal",
+    "creator": "rosebelyaev",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/rosebelyaev/fluent-terminal",
+    "cover": "https://avatars.githubusercontent.com/u/359803821?v=4",
+    "description": "Fluent Terminal: tabbed terminal emulator for Windows 10/11, with split panes, PowerShell and WSL profiles, customizable themes and acrylic transparency for developer command-line workflows."
   }
 ]
