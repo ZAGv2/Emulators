@@ -44908,5 +44908,15 @@
     "url": "https://github.com/flyingkingbee/BruceLeeRemake",
     "cover": "https://avatars.githubusercontent.com/u/65036822?v=4",
     "description": "A homage native remake of C64 Bruce Lee on Windows - no emulator used"
+  },
+  {
+    "name": "androidemu_nes_achievements",
+    "slug": "androidemu-nes-achievements",
+    "creator": "spiiin",
+    "version": "...",
+    "console": "Nintendo Entertainment System",
+    "url": "https://github.com/spiiin/androidemu_nes_achievements",
+    "cover": "https://avatars.githubusercontent.com/u/1622049?v=4",
+    "description": "Nesoid emulator based on https://f-droid.org/repository/browse/?fdid=com.androidemu.nes sources"
   }
 ]
