@@ -44918,5 +44918,65 @@
     "url": "https://github.com/spiiin/androidemu_nes_achievements",
     "cover": "https://avatars.githubusercontent.com/u/1622049?v=4",
     "description": "Nesoid emulator based on https://f-droid.org/repository/browse/?fdid=com.androidemu.nes sources"
+  },
+  {
+    "name": "DolphinX",
+    "slug": "dolphinx",
+    "creator": "GamesExObscura",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/GamesExObscura/DolphinX",
+    "cover": "https://avatars.githubusercontent.com/u/334307487?v=4",
+    "description": "DolphinX: a Windows build of the Dolphin GameCube/Wii emulator with bundled widescreen profiles, game fixes, native NSO GameCube controller support, and Wii–DS connectivity with MelonDSX."
+  },
+  {
+    "name": "dolphinaccelerator",
+    "slug": "dolphinaccelerator",
+    "creator": "snackium",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/snackium/dolphinaccelerator",
+    "cover": "https://avatars.githubusercontent.com/u/202862411?v=4",
+    "description": "Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements."
+  },
+  {
+    "name": "FSA-Webhost",
+    "slug": "fsa-webhost",
+    "creator": "Shabbypenguin",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Shabbypenguin/FSA-Webhost",
+    "cover": "https://avatars.githubusercontent.com/u/367297?v=4",
+    "description": "A docker container of dolphin to self host a webpage that streams dolphin and 4 GBA emulators to be able to play four sword adventures via web browser."
+  },
+  {
+    "name": "PCSX2",
+    "slug": "pcsx2",
+    "creator": "pcsx2emu",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/pcsx2emu/PCSX2",
+    "cover": "https://avatars.githubusercontent.com/u/121533696?v=4",
+    "description": "PCSX2 v2.8.2 PlayStation 2 emulator workspace with Vulkan and Direct3D 11 upscaling, widescreen patches, memory card profiles, and local BIOS dump verification."
+  },
+  {
+    "name": "megaten-battle-tracker",
+    "slug": "megaten-battle-tracker",
+    "creator": "DiamDaya",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/DiamDaya/megaten-battle-tracker",
+    "cover": "https://avatars.githubusercontent.com/u/363225778?v=4",
+    "description": "A companion app for the PCSX2 emulator and Megami Tensei games playable on it."
+  },
+  {
+    "name": "peos-pcsx2",
+    "slug": "peos-pcsx2",
+    "creator": "teddi201252",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/teddi201252/peos-pcsx2",
+    "cover": "https://avatars.githubusercontent.com/u/43644221?v=4",
+    "description": "PCSX2 (the PlayStation 2 emulator) on PeOS: the port, Big Picture in a Starlight window, the recompilers under W^X. Work in progress."
   }
 ]
