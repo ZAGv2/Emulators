@@ -44978,5 +44978,25 @@
     "url": "https://github.com/teddi201252/peos-pcsx2",
     "cover": "https://avatars.githubusercontent.com/u/43644221?v=4",
     "description": "PCSX2 (the PlayStation 2 emulator) on PeOS: the port, Big Picture in a Starlight window, the recompilers under W^X. Work in progress."
+  },
+  {
+    "name": "Darner",
+    "slug": "darner",
+    "creator": "tyr0nsur",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/tyr0nsur/Darner",
+    "cover": "https://avatars.githubusercontent.com/u/123513874?v=4",
+    "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository."
+  },
+  {
+    "name": "floci-ui",
+    "slug": "floci-ui",
+    "creator": "floci-io",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/floci-io/floci-ui",
+    "cover": "https://avatars.githubusercontent.com/u/271436837?v=4",
+    "description": "Any Cloud. Locally. Web console and MCP server for the Floci emulators: AWS, Azure, GCP and OCI."
   }
 ]
