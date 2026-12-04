@@ -44998,5 +44998,65 @@
     "url": "https://github.com/floci-io/floci-ui",
     "cover": "https://avatars.githubusercontent.com/u/271436837?v=4",
     "description": "Any Cloud. Locally. Web console and MCP server for the Floci emulators: AWS, Azure, GCP and OCI."
+  },
+  {
+    "name": "anathema",
+    "slug": "anathema",
+    "creator": "summythq",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/summythq/anathema",
+    "cover": "https://avatars.githubusercontent.com/u/304251593?v=4",
+    "description": "Anathema boots Apple's native x86_64 macOS 27.2 kernel from our own UEFI loader. It doesn't use OpenCore or emulate ARM. It's the real kernel, running natively."
+  },
+  {
+    "name": "tabby-terminal",
+    "slug": "tabby-terminal",
+    "creator": "Shukla537",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Shukla537/tabby-terminal",
+    "cover": "https://avatars.githubusercontent.com/u/359696481?v=4",
+    "description": "Tabby Terminal: cross-platform terminal emulator for Windows 10/11, with split panes, SSH and serial connections, saved layouts and plugin support for sysadmins and developers."
+  },
+  {
+    "name": "mobaxterm",
+    "slug": "mobaxterm",
+    "creator": "PrakashTeam99",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/PrakashTeam99/mobaxterm",
+    "cover": "https://avatars.githubusercontent.com/u/359924682?v=4",
+    "description": "Mobaxterm: all-in-one terminal emulator and remote access client for Windows 10/11, with SSH and SFTP sessions, X11 server forwarding, tabbed local shells and session import for system administrators and network engineers."
+  },
+  {
+    "name": "waves-ssl-g-channel",
+    "slug": "waves-ssl-g-channel",
+    "creator": "zhistepanov",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/zhistepanov/waves-ssl-g-channel",
+    "cover": "https://avatars.githubusercontent.com/u/362061563?v=4",
+    "description": "Waves SSL G Channel for Windows 10/11. Mixes tracks with an emulated SSL 4000 G console channel strip, shaping EQ, dynamics and output level for vocals, drums and full sessions in your DAW."
+  },
+  {
+    "name": "stambha",
+    "slug": "stambha",
+    "creator": "garvitsurana271",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/garvitsurana271/stambha",
+    "cover": "https://avatars.githubusercontent.com/u/251430630?v=4",
+    "description": "Run Apple-silicon macOS on your PC: desktops and laptops. NVIDIA graphics, AMD and Intel experimental, installs over Ethernet or Wi-Fi. Stambha 0.6.2 is out: one download for every GPU."
+  },
+  {
+    "name": "JL-Modern",
+    "slug": "jl-modern",
+    "creator": "sankerXD",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/sankerXD/JL-Modern",
+    "cover": "https://avatars.githubusercontent.com/u/145737894?v=4",
+    "description": "Modernized JL-Mod (J2ME emulator) for retro handhelds: gamepad L2/R2 support, global key mapping, global shaders, global scaling"
   }
 ]
