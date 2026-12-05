@@ -45118,5 +45118,25 @@
     "url": "https://github.com/CaptainTuckerRvB/PS4-Native-Ports-Recomps-Emulators-Apps-Directory",
     "cover": "https://avatars.githubusercontent.com/u/58839795?v=4",
     "description": "A directory to keep track of all the ports to the jailbroken PS4 scene"
+  },
+  {
+    "name": "dolphin-memory-engine",
+    "slug": "dolphin-memory-engine",
+    "creator": "fldtfb4g",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/fldtfb4g/dolphin-memory-engine",
+    "cover": "https://avatars.githubusercontent.com/u/363668788?v=4",
+    "description": "Read and modify emulated memory in real time within the Dolphin emulator"
+  },
+  {
+    "name": "RidersDolphinIshiiruka",
+    "slug": "ridersdolphinishiiruka",
+    "creator": "E-10000F",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/E-10000F/RidersDolphinIshiiruka",
+    "cover": "https://avatars.githubusercontent.com/u/143208836?v=4",
+    "description": "Inspired by Ishiiruka Dolphin and the custom Super Smash Bros Dolphin builds, Built off of Dolphin-2603a, removing unnecesary features and hyper optimizing the emulator for the Sonic Riders games and mods."
   }
 ]
