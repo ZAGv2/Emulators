@@ -45058,5 +45058,65 @@
     "url": "https://github.com/sankerXD/JL-Modern",
     "cover": "https://avatars.githubusercontent.com/u/145737894?v=4",
     "description": "Modernized JL-Mod (J2ME emulator) for retro handhelds: gamepad L2/R2 support, global key mapping, global shaders, global scaling"
+  },
+  {
+    "name": "Resident-Evil-4-Native-Port",
+    "slug": "resident-evil-4-native-port",
+    "creator": "st4rwhx",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/st4rwhx/Resident-Evil-4-Native-Port",
+    "cover": "https://avatars.githubusercontent.com/u/193801354?v=4",
+    "description": "Android · iOS · Windows · Linux — Nightjar, a native port of Resident Evil 4 (GameCube) built from the game's decompilation. No emulator. Touch, controller, keyboard and mouse. Bring your own disc. Linux build in progress."
+  },
+  {
+    "name": "ibox",
+    "slug": "ibox",
+    "creator": "atzski",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/atzski/ibox",
+    "cover": "https://avatars.githubusercontent.com/u/91594743?v=4",
+    "description": "Your games, back on the shelf. A game library for PC and console games on Windows, and on Steam Deck in preview, with real 3D game cases, controller support and one-click emulator setup."
+  },
+  {
+    "name": "Real-Racing-3-PC-Port",
+    "slug": "real-racing-3-pc-port",
+    "creator": "PythonnXD",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/PythonnXD/Real-Racing-3-PC-Port",
+    "cover": "https://avatars.githubusercontent.com/u/95750931?v=4",
+    "description": "A PC port of Real Racing 3, running natively on Windows without Android Emulator"
+  },
+  {
+    "name": "knack_pc",
+    "slug": "knack-pc",
+    "creator": "AbdelmoumenDeghbouche",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/AbdelmoumenDeghbouche/knack_pc",
+    "cover": "https://avatars.githubusercontent.com/u/77674851?v=4",
+    "description": "Native PC port of Knack (PS4): the game's own x86-64 code runs on the PC, with a PS4 runtime and the shadPS4 Vulkan video core. No emulator. 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh"
+  },
+  {
+    "name": "Keisho",
+    "slug": "keisho",
+    "creator": "Keisho-Emu",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Keisho-Emu/Keisho",
+    "cover": "https://avatars.githubusercontent.com/u/356490302?v=4",
+    "description": "A Sega Model 1, 2 & 3 emulator"
+  },
+  {
+    "name": "PS4-Native-Ports-Recomps-Emulators-Apps-Directory",
+    "slug": "ps4-native-ports-recomps-emulators-apps-directory",
+    "creator": "CaptainTuckerRvB",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/CaptainTuckerRvB/PS4-Native-Ports-Recomps-Emulators-Apps-Directory",
+    "cover": "https://avatars.githubusercontent.com/u/58839795?v=4",
+    "description": "A directory to keep track of all the ports to the jailbroken PS4 scene"
   }
 ]
