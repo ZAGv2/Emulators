@@ -45138,5 +45138,15 @@
     "url": "https://github.com/E-10000F/RidersDolphinIshiiruka",
     "cover": "https://avatars.githubusercontent.com/u/143208836?v=4",
     "description": "Inspired by Ishiiruka Dolphin and the custom Super Smash Bros Dolphin builds, Built off of Dolphin-2603a, removing unnecesary features and hyper optimizing the emulator for the Sonic Riders games and mods."
+  },
+  {
+    "name": "VIctory-Hydra",
+    "slug": "victory-hydra",
+    "creator": "ToLIManl",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/ToLIManl/VIctory-Hydra",
+    "cover": "https://avatars.githubusercontent.com/u/75077734?v=4",
+    "description": "Unified multi-fork VIctory D3D12 runtime & shader recompiler for GTA 6 Xbox Series recompilation — combining cool_fox, Neptune_VI, fxceless, Vice-Tay & community fixes for NVIDIA RTX / AMD."
   }
 ]
