@@ -45148,5 +45148,55 @@
     "url": "https://github.com/ToLIManl/VIctory-Hydra",
     "cover": "https://avatars.githubusercontent.com/u/75077734?v=4",
     "description": "Unified multi-fork VIctory D3D12 runtime & shader recompiler for GTA 6 Xbox Series recompilation — combining cool_fox, Neptune_VI, fxceless, Vice-Tay & community fixes for NVIDIA RTX / AMD."
+  },
+  {
+    "name": "vphone-windows",
+    "slug": "vphone-windows",
+    "creator": "atomsprout",
+    "version": "...",
+    "console": "Windows",
+    "url": "https://github.com/atomsprout/vphone-windows",
+    "cover": "https://avatars.githubusercontent.com/u/355637793?v=4",
+    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
+  },
+  {
+    "name": "arturia-emulator-ii-v",
+    "slug": "arturia-emulator-ii-v",
+    "creator": "kiranp1427",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/kiranp1427/arturia-emulator-ii-v",
+    "cover": "https://avatars.githubusercontent.com/u/363585122?v=4",
+    "description": "Arturia Emulator Ii V: software emulation of vintage sampler for Windows 10/11, with 8-bit and 12-bit sampling modes, analog filters, loop and envelope editing, and multi-sample keygroup mapping for retro beat production and sound design."
+  },
+  {
+    "name": "armbat",
+    "slug": "armbat",
+    "creator": "dima-xd",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/dima-xd/armbat",
+    "cover": "https://avatars.githubusercontent.com/u/70838468?v=4",
+    "description": "Run 32-bit ARM Android apps and games on a 64-bit-only device: no root, no 32-bit ABI. A32 to ARM64 JIT (Dynarmic), real bionic userland, own ELF32 loader, syscall layer and platform HLE."
+  },
+  {
+    "name": "Joey64",
+    "slug": "joey64",
+    "creator": "JoeysRetroHandhelds",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/JoeysRetroHandhelds/Joey64",
+    "cover": "https://avatars.githubusercontent.com/u/44435198?v=4",
+    "description": "Joey64 is a Nintendo 64 emulator for Android handhelds, controller-first, with per-game fixes, lower lag, netplay and RetroArch saves."
+  },
+  {
+    "name": "mqttprobe",
+    "slug": "mqttprobe",
+    "creator": "bluegrassiot",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/bluegrassiot/mqttprobe",
+    "cover": "https://avatars.githubusercontent.com/u/123216319?v=4",
+    "description": "The MQTT diagnostic tool built for IIoT. Connect to any broker, browse/filter live topics, inspect payloads, chart payload fields. Native Sparkplug B dashboard and MQTT/SpB node emulation."
   }
 ]
