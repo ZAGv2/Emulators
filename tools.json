@@ -45198,5 +45198,25 @@
     "url": "https://github.com/bluegrassiot/mqttprobe",
     "cover": "https://avatars.githubusercontent.com/u/123216319?v=4",
     "description": "The MQTT diagnostic tool built for IIoT. Connect to any broker, browse/filter live topics, inspect payloads, chart payload fields. Native Sparkplug B dashboard and MQTT/SpB node emulation."
+  },
+  {
+    "name": "darling-dolphin-ppc",
+    "slug": "darling-dolphin-ppc",
+    "creator": "darlinghq",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/darlinghq/darling-dolphin-ppc",
+    "cover": "https://avatars.githubusercontent.com/u/15021662?v=4",
+    "description": "PowerPC CPU core extracted from Dolphin (dolphin-emu/dolphin), used by Darling's ppc emulator backend"
+  },
+  {
+    "name": "wii-mobile",
+    "slug": "wii-mobile",
+    "creator": "juninhopedreirochernobill-a11y",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/juninhopedreirochernobill-a11y/wii-mobile",
+    "cover": "https://avatars.githubusercontent.com/u/224338875?v=4",
+    "description": "🎮 Launcher Android em português para jogar backups de Wii com Dolphin. Escolha a pasta do jogo, toque em JOGAR e ajuste os gráficos. APK nas Releases."
   }
 ]
