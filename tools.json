@@ -45248,5 +45248,85 @@
     "url": "https://github.com/Ahmed-Abousaif/Omnidroid",
     "cover": "https://avatars.githubusercontent.com/u/83518564?v=4",
     "description": "All in one emulator on Android!"
+  },
+  {
+    "name": "RenHDrum",
+    "slug": "renhdrum",
+    "creator": "trzz1214",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/trzz1214/RenHDrum",
+    "cover": "https://avatars.githubusercontent.com/u/162259342?v=4",
+    "description": "Feel every note, click and texture of Switch HD Rumble on the controller you already own. A Rust engine for emulators and PC recomps: DualSense HD Haptics+, Switch Pro, Xbox. Drop-in C ABI."
+  },
+  {
+    "name": "bluestacks-5-emulator-kadalin",
+    "slug": "bluestacks-5-emulator-kadalin",
+    "creator": "VibiShelby",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/VibiShelby/bluestacks-5-emulator-kadalin",
+    "cover": "https://avatars.githubusercontent.com/u/214788080?v=4",
+    "description": "Bluestacks 5 Emulator Kadalin provides a desktop runtime for Android applications."
+  },
+  {
+    "name": "spirited-drive",
+    "slug": "spirited-drive",
+    "creator": "BytesNRust",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/BytesNRust/spirited-drive",
+    "cover": "https://avatars.githubusercontent.com/u/351164366?v=4",
+    "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD."
+  },
+  {
+    "name": "baremetaldos",
+    "slug": "baremetaldos",
+    "creator": "mmoroca",
+    "version": "...",
+    "console": "DOS",
+    "url": "https://github.com/mmoroca/baremetaldos",
+    "cover": "https://avatars.githubusercontent.com/u/312635?v=4",
+    "description": "BM-DOS: DOSBox on bare metal Raspberry Pi."
+  },
+  {
+    "name": "box4",
+    "slug": "box4",
+    "creator": "patrickiel",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/patrickiel/box4",
+    "cover": "https://avatars.githubusercontent.com/u/86125971?v=4",
+    "description": "VST3 plugin and standalone app that runs the original firmware of the DL4, MM4 and FM4 stompboxes: an 8051 + DSP56300 emulator, not a model"
+  },
+  {
+    "name": "Tiles-Survive-Auto-Bot",
+    "slug": "tiles-survive-auto-bot",
+    "creator": "1gaSPb",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/1gaSPb/Tiles-Survive-Auto-Bot",
+    "cover": "https://avatars.githubusercontent.com/u/139121580?v=4",
+    "description": "ibot2 — бот для Tiles Survive (Windows): база, рейды, зомби, рудник, сбор с плит, энергия. Управление из Telegram. Работает с ПК-клиентом и эмуляторами (LDPlayer, MSI App Player), в песочнице Sandboxie. Один ibot2.exe, быстрый цикл, дешево: 7д/300₽ · 30д/700₽. Пробный период."
+  },
+  {
+    "name": "J2ME-BUILDER-IDE",
+    "slug": "j2me-builder-ide",
+    "creator": "Dahmalahi",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Dahmalahi/J2ME-BUILDER-IDE",
+    "cover": "https://avatars.githubusercontent.com/u/143741043?v=4",
+    "description": "J2ME Builder IDE A complete J2ME (MIDP 2.0 / CLDC 1.1) development environment that runs on your Android phone. Write MIDlets, compile them, preverify them, package a .jar + .jad, and open the result in an emulator — without a PC.  By DASH ANIMATION V2 ·"
+  },
+  {
+    "name": "bifrost-emu",
+    "slug": "bifrost-emu",
+    "creator": "sloppyman2567",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/sloppyman2567/bifrost-emu",
+    "cover": "https://avatars.githubusercontent.com/u/262963903?v=4",
+    "description": "Fast ARM64 user-mode emulator for x86_64 Linux"
   }
 ]
