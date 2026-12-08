@@ -45228,5 +45228,25 @@
     "url": "https://github.com/christianhaitian/dArkOS",
     "cover": "https://avatars.githubusercontent.com/u/22970448?v=4",
     "description": "Debian based ArkOS"
+  },
+  {
+    "name": "prism-research",
+    "slug": "prism-research",
+    "creator": "AlphaPrism-dev",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/AlphaPrism-dev/prism-research",
+    "cover": "https://avatars.githubusercontent.com/u/364360423?v=4",
+    "description": "BIONZ X/XR clean-room execution environment, hardware contracts, and firmware research. Project discord:"
+  },
+  {
+    "name": "Omnidroid",
+    "slug": "omnidroid",
+    "creator": "Ahmed-Abousaif",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Ahmed-Abousaif/Omnidroid",
+    "cover": "https://avatars.githubusercontent.com/u/83518564?v=4",
+    "description": "All in one emulator on Android!"
   }
 ]
