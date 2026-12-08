@@ -45218,5 +45218,15 @@
     "url": "https://github.com/juninhopedreirochernobill-a11y/wii-mobile",
     "cover": "https://avatars.githubusercontent.com/u/224338875?v=4",
     "description": "🎮 Launcher Android em português para jogar backups de Wii com Dolphin. Escolha a pasta do jogo, toque em JOGAR e ajuste os gráficos. APK nas Releases."
+  },
+  {
+    "name": "dArkOS",
+    "slug": "darkos",
+    "creator": "christianhaitian",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/christianhaitian/dArkOS",
+    "cover": "https://avatars.githubusercontent.com/u/22970448?v=4",
+    "description": "Debian based ArkOS"
   }
 ]
