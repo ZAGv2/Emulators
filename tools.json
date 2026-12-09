@@ -45328,5 +45328,15 @@
     "url": "https://github.com/sloppyman2567/bifrost-emu",
     "cover": "https://avatars.githubusercontent.com/u/262963903?v=4",
     "description": "Fast ARM64 user-mode emulator for x86_64 Linux"
+  },
+  {
+    "name": "c64.rb",
+    "slug": "c64-rb",
+    "creator": "pda",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/pda/c64.rb",
+    "cover": "https://avatars.githubusercontent.com/u/15759?v=4",
+    "description": "Commodore 64 emulator in Ruby"
   }
 ]
