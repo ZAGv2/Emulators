@@ -45338,5 +45338,75 @@
     "url": "https://github.com/pda/c64.rb",
     "cover": "https://avatars.githubusercontent.com/u/15759?v=4",
     "description": "Commodore 64 emulator in Ruby"
+  },
+  {
+    "name": "DolphinPro",
+    "slug": "dolphinpro",
+    "creator": "BladesmithNote",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/BladesmithNote/DolphinPro",
+    "cover": "https://avatars.githubusercontent.com/u/359584921?v=4",
+    "description": "Unofficial enhanced Windows build of Dolphin Emulator for GameCube and Wii, with performance tweaks, an installer and a portable package."
+  },
+  {
+    "name": "motionsource-android-controller",
+    "slug": "motionsource-android-controller",
+    "creator": "entitydeputygateway",
+    "version": "...",
+    "console": "Android",
+    "url": "https://github.com/entitydeputygateway/motionsource-android-controller",
+    "cover": "https://avatars.githubusercontent.com/u/351920269?v=4",
+    "description": "MotionSource Android Controller is a network telemetry utility that streams real-time accelerometer and gyroscope sensor data from Android smartphones to PC emulators over Wi-Fi. Gamers use this tool to enable motion controls and tilt aiming in desktop gaming setups."
+  },
+  {
+    "name": "dolphin-emulator",
+    "slug": "dolphin-emulator",
+    "creator": "Crownlunadescribe",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Crownlunadescribe/dolphin-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/295996646?v=4",
+    "description": "Dolphin Emulator 5.3 pre-configured environment for seamless desktop software utility deployment in 2026."
+  },
+  {
+    "name": "dolphincell",
+    "slug": "dolphincell",
+    "creator": "thegrimminventor-pixel",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/thegrimminventor-pixel/dolphincell",
+    "cover": "https://avatars.githubusercontent.com/u/324440098?v=4",
+    "description": "A from-scratch GameCube emulator for the PlayStation 3 (WIP) — help wanted on a framework problem."
+  },
+  {
+    "name": "dolphin-mcp-toolchain",
+    "slug": "dolphin-mcp-toolchain",
+    "creator": "EvanClements",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/EvanClements/dolphin-mcp-toolchain",
+    "cover": "https://avatars.githubusercontent.com/u/1566413?v=4",
+    "description": "Build Felk's Python-scripting Dolphin fork on modern Linux and drive it over MCP: headless oracle, PKGBUILDs, devcontainer, agent skill."
+  },
+  {
+    "name": "dolphin-windows-haoke",
+    "slug": "dolphin-windows-haoke",
+    "creator": "zh1414319052-lgtm",
+    "version": "...",
+    "console": "Windows",
+    "url": "https://github.com/zh1414319052-lgtm/dolphin-windows-haoke",
+    "cover": "https://avatars.githubusercontent.com/u/351159998?v=4",
+    "description": "海豚模拟器 (Dolphin Emulator) Windows 浩科优化版 2609b-Haoke.1 — 方案C 2.5D双主题、6槽可视存档墙、Wii一键控制预设、200Hz原生Wii摇晃热键、精简ZIP备份与中文金手指导入，GPL-2.0-or-later 对应源码"
+  },
+  {
+    "name": "winvision",
+    "slug": "winvision",
+    "creator": "rldevde",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/rldevde/winvision",
+    "cover": "https://avatars.githubusercontent.com/u/273818401?v=4",
+    "description": "A Linux game manager — install and run Windows games through Wine/Proton/umu-run, plus native Linux games and emulators, all from a single UI. A curated catalog ships templates for Battle.net, Epic Games Launcher, GOG Galaxy, Ubisoft Connect, EA app, PCSX2 and many more."
   }
 ]
