@@ -45408,5 +45408,35 @@
     "url": "https://github.com/rldevde/winvision",
     "cover": "https://avatars.githubusercontent.com/u/273818401?v=4",
     "description": "A Linux game manager — install and run Windows games through Wine/Proton/umu-run, plus native Linux games and emulators, all from a single UI. A curated catalog ships templates for Battle.net, Epic Games Launcher, GOG Galaxy, Ubisoft Connect, EA app, PCSX2 and many more."
+  },
+  {
+    "name": "go-linux",
+    "slug": "go-linux",
+    "creator": "goccy",
+    "version": "...",
+    "console": "Linux",
+    "url": "https://github.com/goccy/go-linux",
+    "cover": "https://avatars.githubusercontent.com/u/209884?v=4",
+    "description": "A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo"
+  },
+  {
+    "name": "BananaLinux",
+    "slug": "bananalinux",
+    "creator": "Bananalinux",
+    "version": "...",
+    "console": "Linux",
+    "url": "https://github.com/Bananalinux/BananaLinux",
+    "cover": "https://avatars.githubusercontent.com/u/364779667?v=4",
+    "description": "A light Linux for the Anbernic RG DS and RG DS Plus: boots to its own menu in seconds, two DS emulators straight onto both screens, RetroArch, and an App Store."
+  },
+  {
+    "name": "Vista",
+    "slug": "vista",
+    "creator": "aks796",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/aks796/Vista",
+    "cover": "https://avatars.githubusercontent.com/u/279920422?v=4",
+    "description": "PlayStation Vita games on the Nintendo Switch, running natively"
   }
 ]
