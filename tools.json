@@ -45438,5 +45438,85 @@
     "url": "https://github.com/aks796/Vista",
     "cover": "https://avatars.githubusercontent.com/u/279920422?v=4",
     "description": "PlayStation Vita games on the Nintendo Switch, running natively"
+  },
+  {
+    "name": "earth64",
+    "slug": "earth64",
+    "creator": "supermochi64",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/supermochi64/earth64",
+    "cover": "https://avatars.githubusercontent.com/u/340363269?v=4",
+    "description": "Turn any place on Earth into a Super Mario 64 ROM. Draw a rectangle on the map and your browser builds its streets, buildings, water and people into a playable N64 level. Runs in any N64 emulator; bring your own SM64 (USA) ROM."
+  },
+  {
+    "name": "ollee-mip",
+    "slug": "ollee-mip",
+    "creator": "lorah2262-ops",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/lorah2262-ops/ollee-mip",
+    "cover": "https://avatars.githubusercontent.com/u/347914443?v=4",
+    "description": "A colour MIP screen (JDI LPM009M360A) in the Ollee Watch: soldering guide, firmware (31 faces, 3D chess, BLE OTA) and a browser emulator"
+  },
+  {
+    "name": "Ensoniq-ASR-10-Emulator",
+    "slug": "ensoniq-asr-10-emulator",
+    "creator": "dudumil",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/dudumil/Ensoniq-ASR-10-Emulator",
+    "cover": "https://avatars.githubusercontent.com/u/260340890?v=4",
+    "description": "Emulator of the Ensoniq ASR-10 sampler, running the original OS, with the ESP effects processor and the OTIS sample playback chip. Settings menu for MIDI and audio (ASIO). Windows."
+  },
+  {
+    "name": "ClassicMac",
+    "slug": "classicmac",
+    "creator": "amcchord",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/amcchord/ClassicMac",
+    "cover": "https://avatars.githubusercontent.com/u/9466882?v=4",
+    "description": "The whole classic Mac OS era on Apple Silicon: a native macOS app emulating a 68040 Quadra 800 and a PowerPC Power Mac G4 on a custom QEMU build"
+  },
+  {
+    "name": "brighton",
+    "slug": "brighton",
+    "creator": "sqmrak",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/sqmrak/brighton",
+    "cover": "https://avatars.githubusercontent.com/u/128694621?v=4",
+    "description": "legacy ios emulator"
+  },
+  {
+    "name": "AppleBridge",
+    "slug": "applebridge",
+    "creator": "LoetLuemmel",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/LoetLuemmel/AppleBridge",
+    "cover": "https://avatars.githubusercontent.com/u/20595551?v=4",
+    "description": "An agentic infrastructure for classic Mac OS: automatic application discovery, AETE-based semantic knowledge graphs, dynamic MCP tools, Apple Event orchestration, remote software development and natural language interaction with real and emulated Macs."
+  },
+  {
+    "name": "CemuBones",
+    "slug": "cemubones",
+    "creator": "aedurappa",
+    "version": "...",
+    "console": "Nintendo Entertainment System",
+    "url": "https://github.com/aedurappa/CemuBones",
+    "cover": "https://avatars.githubusercontent.com/u/317636075?v=4",
+    "description": "Cemu Bones is an Android emulator"
+  },
+  {
+    "name": "halo3-ios-port-beta",
+    "slug": "halo3-ios-port-beta",
+    "creator": "IGVartolu",
+    "version": "...",
+    "console": "iOS",
+    "url": "https://github.com/IGVartolu/halo3-ios-port-beta",
+    "cover": "https://avatars.githubusercontent.com/u/174648991?v=4",
+    "description": "Halo 3 iOS Port (BETA): native iOS/iPadOS port of the Halo 3 decompilation (no emulator), Vulkan on Metal via MoltenVK, touch and controller support. Sierra 117 playable; busy fights still drop to 12-15 fps. Needs your own Halo 3 Xbox 360 disc. No game code or builds here. Not affiliated with Microsoft, 343 Industries or Bungie."
   }
 ]
