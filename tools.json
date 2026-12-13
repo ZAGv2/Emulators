@@ -45518,5 +45518,45 @@
     "url": "https://github.com/IGVartolu/halo3-ios-port-beta",
     "cover": "https://avatars.githubusercontent.com/u/174648991?v=4",
     "description": "Halo 3 iOS Port (BETA): native iOS/iPadOS port of the Halo 3 decompilation (no emulator), Vulkan on Metal via MoltenVK, touch and controller support. Sierra 117 playable; busy fights still drop to 12-15 fps. Needs your own Halo 3 Xbox 360 disc. No game code or builds here. Not affiliated with Microsoft, 343 Industries or Bungie."
+  },
+  {
+    "name": "XenobladeChroniclesArchipelago",
+    "slug": "xenobladechroniclesarchipelago",
+    "creator": "WillBAnders",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/WillBAnders/XenobladeChroniclesArchipelago",
+    "cover": "https://avatars.githubusercontent.com/u/35618116?v=4",
+    "description": "Archipelago randomizer for Xenoblade Chronicles (Wii) running with Dolphin Emulator."
+  },
+  {
+    "name": "retro-emulator-setup",
+    "slug": "retro-emulator-setup",
+    "creator": "MasterOfGenies",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/MasterOfGenies/retro-emulator-setup",
+    "cover": "https://avatars.githubusercontent.com/u/358935123?v=4",
+    "description": "Portable Windows PC + NVIDIA Shield retro emulator setup (ES-DE, RetroArch, Dolphin, PCSX2) with dark-mode async ROM importer — configs & scripts only, no ROMs"
+  },
+  {
+    "name": "sadx-gx-android",
+    "slug": "sadx-gx-android",
+    "creator": "HyperboyFx",
+    "version": "...",
+    "console": "Android",
+    "url": "https://github.com/HyperboyFx/sadx-gx-android",
+    "cover": "https://avatars.githubusercontent.com/u/255952418?v=4",
+    "description": "Unofficial Android launcher for the GameCube version of Sonic Adventure DX, built on the Dolphin emulator. No game files included: pick your own disc image and press Start. Preconfigured for low-end phones."
+  },
+  {
+    "name": "pcsx2-emulator",
+    "slug": "pcsx2-emulator",
+    "creator": "emanoelatef2026",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/emanoelatef2026/pcsx2-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/281604266?v=4",
+    "description": "PCSX2 Emulator runs PlayStation 2 games at higher internal resolutions and captures save states."
   }
 ]
