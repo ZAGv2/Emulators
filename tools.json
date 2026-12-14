@@ -45568,5 +45568,35 @@
     "url": "https://github.com/droidrun/mobilerun",
     "cover": "https://avatars.githubusercontent.com/u/207381488?v=4",
     "description": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test apps, run benchmarks, and let agents control phones 🤖"
+  },
+  {
+    "name": "cdj3k-emu",
+    "slug": "cdj3k-emu",
+    "creator": "NTSR-Division",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/NTSR-Division/cdj3k-emu",
+    "cover": "https://avatars.githubusercontent.com/u/361203355?v=4",
+    "description": "An emulator for the Linux based CDJs in QEMU, with emulated SPI controls, jog LCD, USB, PC-LINK and Pro DJ Link network"
+  },
+  {
+    "name": "ptolemy",
+    "slug": "ptolemy",
+    "creator": "dadanobel",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/dadanobel/ptolemy",
+    "cover": "https://avatars.githubusercontent.com/u/243322173?v=4",
+    "description": "A PowerPC-based Mac emulator for Apple Silicon processors. It supports Mac OS 9 and X without any modifications: PowerPC code is converted to ARM64 and executed on Mac cores managed by Hypervisor.framework, while a custom drivers controls the emulated Radeon and Voodoo cards, whose 3D graphics are processed on the GPU using Metal."
+  },
+  {
+    "name": "Resistance-Fall-of-Man-Recomp",
+    "slug": "resistance-fall-of-man-recomp",
+    "creator": "miroslavdanutalexandru-alt",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp",
+    "cover": "https://avatars.githubusercontent.com/u/295096696?v=4",
+    "description": "Native PC port of Resistance: Fall of Man (PS3) by static recompilation: no emulator. Own Direct3D 12 renderer with DLSS/DLAA, FSR 3.1 and XeSS, 60 fps and more, ultrawide, raw mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC."
   }
 ]
