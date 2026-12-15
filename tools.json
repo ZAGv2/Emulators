@@ -45598,5 +45598,125 @@
     "url": "https://github.com/miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp",
     "cover": "https://avatars.githubusercontent.com/u/295096696?v=4",
     "description": "Native PC port of Resistance: Fall of Man (PS3) by static recompilation: no emulator. Own Direct3D 12 renderer with DLSS/DLAA, FSR 3.1 and XeSS, 60 fps and more, ultrawide, raw mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC."
+  },
+  {
+    "name": "Fractal",
+    "slug": "fractal",
+    "creator": "dfdx047",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/dfdx047/Fractal",
+    "cover": "https://avatars.githubusercontent.com/u/58916837?v=4",
+    "description": "A Wii U Emulator designed for phones"
+  },
+  {
+    "name": "asoft-hosted",
+    "slug": "asoft-hosted",
+    "creator": "alpersamur3",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/alpersamur3/asoft-hosted",
+    "cover": "https://avatars.githubusercontent.com/u/85391235?v=4",
+    "description": "iOS 27 on Android phones without an emulator: the engine, kernel patches, App Store service and Metal plug-in recipe of ASoftware iOS"
+  },
+  {
+    "name": "WinFour",
+    "slug": "winfour",
+    "creator": "blue0x1",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/blue0x1/WinFour",
+    "cover": "https://avatars.githubusercontent.com/u/52697989?v=4",
+    "description": "Real Windows 10 on a jailbroken PS4 Pro: not an emulator, not a VM"
+  },
+  {
+    "name": "gta6-save-to-anything",
+    "slug": "gta6-save-to-anything",
+    "creator": "Noamb15",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Noamb15/gta6-save-to-anything",
+    "cover": "https://avatars.githubusercontent.com/u/44144862?v=4",
+    "description": "GTA 6 Save to Anything: move your GTA VI saves between PS5, Xbox (beta) and 16 PC emulators (Victory, Mandy, VODKA, LarpCity, Leila, ReVIctory, kestrel-next and more), or from one emulator to another. One app. Free, open source."
+  },
+  {
+    "name": "How-To-Fish-Auto-Reel-Bot",
+    "slug": "how-to-fish-auto-reel-bot",
+    "creator": "unicornjaguarcure",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/unicornjaguarcure/How-To-Fish-Auto-Reel-Bot",
+    "cover": "https://avatars.githubusercontent.com/u/342940307?v=4",
+    "description": "Automated fishing cast, instant bite hook, and aerial shot aimbot utility for How to Fish"
+  },
+  {
+    "name": "XinHeLianSheng-Pro2-Bridge",
+    "slug": "xinheliansheng-pro2-bridge",
+    "creator": "LeonChrome",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/LeonChrome/XinHeLianSheng-Pro2-Bridge",
+    "cover": "https://avatars.githubusercontent.com/u/16395913?v=4",
+    "description": "在 Windows 10/11 上使用 Switch 2 Pro 和初代 Pro 手柄。支持 Steam，可模拟 Xbox 或 PS5 手柄、调节 HD 震动、改键，也能转发到一代 Switch。 | Use Switch 2 Pro and Switch Pro controllers on Windows 10/11. Play on Steam, emulate Xbox or PS5 controllers, tune HD rumble, remap buttons or relay to an original Switch."
+  },
+  {
+    "name": "brainworx-bx-console-ssl-4000-e",
+    "slug": "brainworx-bx-console-ssl-4000-e",
+    "creator": "kelechipeng45",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/kelechipeng45/brainworx-bx-console-ssl-4000-e",
+    "cover": "https://avatars.githubusercontent.com/u/366898118?v=4",
+    "description": "Brainworx bx_console SSL 4000 E is a channel strip plugin that emulates the SSL 4000 E analog console for mixing and tracking sessions in Windows DAWs."
+  },
+  {
+    "name": "brainworx-bx-console-n",
+    "slug": "brainworx-bx-console-n",
+    "creator": "aydinomar75",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/aydinomar75/brainworx-bx-console-n",
+    "cover": "https://avatars.githubusercontent.com/u/368607674?v=4",
+    "description": "Brainworx Bx Console N is a channel strip plugin that emulates the Neve console signal path for mixing and tracking in Windows DAWs."
+  },
+  {
+    "name": "softube-tube-tech-smps-2b",
+    "slug": "softube-tube-tech-smps-2b",
+    "creator": "Nasserv1999",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Nasserv1999/softube-tube-tech-smps-2b",
+    "cover": "https://avatars.githubusercontent.com/u/366876893?v=4",
+    "description": "Models and emulates the saturation and EQ stages of the Tube-Tech SMPS 2B stereo compressor in a Windows plugin."
+  },
+  {
+    "name": "box4",
+    "slug": "box4",
+    "creator": "60cycle",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/60cycle/box4",
+    "cover": "https://avatars.githubusercontent.com/u/369121153?v=4",
+    "description": "VST3 plugin and standalone app that runs the original firmware of the DL4, MM4 and FM4 stompboxes: an 8051 + DSP56300 emulator, not a model"
+  },
+  {
+    "name": "pocket-bolts",
+    "slug": "pocket-bolts",
+    "creator": "BruhMeh",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/BruhMeh/pocket-bolts",
+    "cover": "https://avatars.githubusercontent.com/u/25831196?v=4",
+    "description": "Pocket Bolts: sets up RetroArch and standalone emulators on AYANEO and Konkr Android handhelds, driven by the built-in controller. Unofficial."
+  },
+  {
+    "name": "BGH-Universal-PS5-Game-Hub",
+    "slug": "bgh-universal-ps5-game-hub",
+    "creator": "bawertl",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/bawertl/BGH-Universal-PS5-Game-Hub",
+    "cover": "https://avatars.githubusercontent.com/u/199495639?v=4",
+    "description": "BGH – All-in-One Game Library & Emulator Launcher for jailbroken PS5 consoles. Launch PS5, PS4 and supported emulated games from one interface."
   }
 ]
