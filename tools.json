@@ -45718,5 +45718,15 @@
     "url": "https://github.com/bawertl/BGH-Universal-PS5-Game-Hub",
     "cover": "https://avatars.githubusercontent.com/u/199495639?v=4",
     "description": "BGH – All-in-One Game Library & Emulator Launcher for jailbroken PS5 consoles. Launch PS5, PS4 and supported emulated games from one interface."
+  },
+  {
+    "name": "jspspemu",
+    "slug": "jspspemu",
+    "creator": "soywiz",
+    "version": "...",
+    "console": "PlayStation Portable",
+    "url": "https://github.com/soywiz/jspspemu",
+    "cover": "https://avatars.githubusercontent.com/u/570848?v=4",
+    "description": "typescript psp emulator https://jspspemu.soywiz.com/"
   }
 ]
