@@ -45808,5 +45808,25 @@
     "url": "https://github.com/ps6sx2/ps6sx2",
     "cover": "https://avatars.githubusercontent.com/u/323028790?v=4",
     "description": "ps6sx2 C++20 render-target manifest and cover-shelf companion for Sword's in-game PlayStation 2 emulator core running on the JoySystem TV inside Grand Theft Auto VI."
+  },
+  {
+    "name": "oxideterm",
+    "slug": "oxideterm",
+    "creator": "AnalyseDeCircuit",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/AnalyseDeCircuit/oxideterm",
+    "cover": "https://avatars.githubusercontent.com/u/161135243?v=4",
+    "description": "A high-performance terminal emulator and SSH client. More sessions, less memory."
+  },
+  {
+    "name": "revyl-cli",
+    "slug": "revyl-cli",
+    "creator": "RevylAI",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/RevylAI/revyl-cli",
+    "cover": "https://avatars.githubusercontent.com/u/137441477?v=4",
+    "description": "Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills"
   }
 ]
