@@ -45728,5 +45728,85 @@
     "url": "https://github.com/soywiz/jspspemu",
     "cover": "https://avatars.githubusercontent.com/u/570848?v=4",
     "description": "typescript psp emulator https://jspspemu.soywiz.com/"
+  },
+  {
+    "name": "Dolphin-RG405M-pirry",
+    "slug": "dolphin-rg405m-pirry",
+    "creator": "pirrypirrypirry",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/pirrypirrypirry/Dolphin-RG405M-pirry",
+    "cover": "https://avatars.githubusercontent.com/u/312234440?v=4",
+    "description": "Optimized GameCube emulator for the Anbernic RG405M (Unisoc T618, Mali-G52, Android) – Dolphin fork with a faster ARM64 JIT, dual core fixes and per-game settings, 125 games tested"
+  },
+  {
+    "name": "Phactory-Dolphin",
+    "slug": "phactory-dolphin",
+    "creator": "techphactorysolutions",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/techphactorysolutions/Phactory-Dolphin",
+    "cover": "https://avatars.githubusercontent.com/u/299894000?v=4",
+    "description": "GC emulator "
+  },
+  {
+    "name": "dolphin-emulator",
+    "slug": "dolphin-emulator",
+    "creator": "diameterrogueknit",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/diameterrogueknit/dolphin-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/292460766?v=4",
+    "description": "Dolphin Emulator 2026 automated deployment pipeline for rapid desktop software utility setup and execution."
+  },
+  {
+    "name": "PadAtlas",
+    "slug": "padatlas",
+    "creator": "Razor2000",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Razor2000/PadAtlas",
+    "cover": "https://avatars.githubusercontent.com/u/5347343?v=4",
+    "description": "Controller mapping for emulators: see, and change, how your controller is mapped in MAME, Dolphin and RetroArch."
+  },
+  {
+    "name": "weepro",
+    "slug": "weepro",
+    "creator": "CustomGPTer",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/CustomGPTer/weepro",
+    "cover": "https://avatars.githubusercontent.com/u/215191807?v=4",
+    "description": "Wee Pro: A private Wii emulator, with play together nearby. Wee Pro plays your own Wii discs and Wii homebrew on Android, built on the Dolphin core. Save named states, adjust graphics per game, play together over Wi-Fi or a hotspot, or use a second phone as a Bluetooth controller. Free Android app (APK). No adverts. Download: torusapps.com/weepro"
+  },
+  {
+    "name": "Emulator-consoles",
+    "slug": "emulator-consoles",
+    "creator": "aleeacoosta-maker",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/aleeacoosta-maker/Emulator-consoles",
+    "cover": "https://avatars.githubusercontent.com/u/331748596?v=4",
+    "description": "Nexo — plug-and-play game launcher for macOS and Windows. Emulators are bundled, installed offline and tested on first launch. No games or BIOS included."
+  },
+  {
+    "name": "ovrk-x2x",
+    "slug": "ovrk-x2x",
+    "creator": "DaveOVRK99",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/DaveOVRK99/ovrk-x2x",
+    "cover": "https://avatars.githubusercontent.com/u/242424593?v=4",
+    "description": "OVRK X2X: PlayStation 2 emulator core for the OVRK app. A fork of ARMSX2 (itself a fork of PCSX2). GPL-3.0."
+  },
+  {
+    "name": "ps6sx2",
+    "slug": "ps6sx2",
+    "creator": "ps6sx2",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/ps6sx2/ps6sx2",
+    "cover": "https://avatars.githubusercontent.com/u/323028790?v=4",
+    "description": "ps6sx2 C++20 render-target manifest and cover-shelf companion for Sword's in-game PlayStation 2 emulator core running on the JoySystem TV inside Grand Theft Auto VI."
   }
 ]
