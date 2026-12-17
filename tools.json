@@ -45828,5 +45828,35 @@
     "url": "https://github.com/RevylAI/revyl-cli",
     "cover": "https://avatars.githubusercontent.com/u/137441477?v=4",
     "description": "Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills"
+  },
+  {
+    "name": "cloudemu",
+    "slug": "cloudemu",
+    "creator": "stackshy",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/stackshy/cloudemu",
+    "cover": "https://avatars.githubusercontent.com/u/269386090?v=4",
+    "description": "Local emulator for AWS, Azure, GCP, OCI and Kubernetes. Run one Docker container and point your app, SDKs, CLIs or Terraform at it. No cloud account, no bill."
+  },
+  {
+    "name": "yuzu-deployment-pipeline",
+    "slug": "yuzu-deployment-pipeline",
+    "creator": "h4ltbackend",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/h4ltbackend/yuzu-deployment-pipeline",
+    "cover": "https://avatars.githubusercontent.com/u/216328765?v=4",
+    "description": "Yuzu Deployment Pipeline emulates Switch hardware and renders games at configurable resolutions."
+  },
+  {
+    "name": "runidbg",
+    "slug": "runidbg",
+    "creator": "tiwe0",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/tiwe0/runidbg",
+    "cover": "https://avatars.githubusercontent.com/u/53402365?v=4",
+    "description": "High-performance Android ARM64 .so emulator, zero-copy binary tracer, QuickJS engine, async multi-core RPC & MCP server in pure Rust"
   }
 ]
