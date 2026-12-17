@@ -46058,5 +46058,25 @@
     "url": "https://github.com/mcbridet/Blue",
     "cover": "https://avatars.githubusercontent.com/u/4342988?v=4",
     "description": "A blazing-fast, feature-rich Apple Mac OS 8, 9 & Pippin runtime"
+  },
+  {
+    "name": "SkylandersVirtualPortal",
+    "slug": "skylandersvirtualportal",
+    "creator": "Jexxad",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Jexxad/SkylandersVirtualPortal",
+    "cover": "https://avatars.githubusercontent.com/u/147394654?v=4",
+    "description": "Turn your Android phone into a Skylanders Portal of Power for Cemu, Dolphin, RPCS3 and Azahar over Wi-Fi. Works with real figures via NFC."
+  },
+  {
+    "name": "mod-in-game-tv",
+    "slug": "mod-in-game-tv",
+    "creator": "viper-mods",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/viper-mods/mod-in-game-tv",
+    "cover": "https://avatars.githubusercontent.com/u/367163961?v=4",
+    "description": "In-Game TV: Watch and play anything on Jason's TV and in-world TVs across Leonida: live desktop & emulator capture (PCSX2, RetroArch, PPSSPP, Dolphin, RPCS3, Chrome/YouTube/Twitch/Plex/Jellyfin, VLC)... | GTA VI (GTA 6) PC mod for VIper"
   }
 ]
