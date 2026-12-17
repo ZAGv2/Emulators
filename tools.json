@@ -45858,5 +45858,205 @@
     "url": "https://github.com/tiwe0/runidbg",
     "cover": "https://avatars.githubusercontent.com/u/53402365?v=4",
     "description": "High-performance Android ARM64 .so emulator, zero-copy binary tracer, QuickJS engine, async multi-core RPC & MCP server in pure Rust"
+  },
+  {
+    "name": "softube-summit-audio-tla-100a",
+    "slug": "softube-summit-audio-tla-100a",
+    "creator": "Ritunet200",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Ritunet200/softube-summit-audio-tla-100a",
+    "cover": "https://avatars.githubusercontent.com/u/366192584?v=4",
+    "description": "For mixing and mastering engineers, Softube Summit Audio TLA 100A is the Windows plugin that emulates the Summit tube leveling amplifier on tracks and buses."
+  },
+  {
+    "name": "waves-api-2500",
+    "slug": "waves-api-2500",
+    "creator": "Tech-sync-green",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Tech-sync-green/waves-api-2500",
+    "cover": "https://avatars.githubusercontent.com/u/366166829?v=4",
+    "description": "Waves Api 2500 is a stereo bus compressor plugin that emulates the original analog VCA unit for mixing and mastering on Windows."
+  },
+  {
+    "name": "uad-lexicon-224",
+    "slug": "uad-lexicon-224",
+    "creator": "bharatt2002",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/bharatt2002/uad-lexicon-224",
+    "cover": "https://avatars.githubusercontent.com/u/366172899?v=4",
+    "description": "Emulates the Lexicon 224 digital reverb and its LARC controller as a Windows plugin emulation of Uad Lexicon 224."
+  },
+  {
+    "name": "fuse-audio-labs-vpre-376",
+    "slug": "fuse-audio-labs-vpre-376",
+    "creator": "Riverideowl",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Riverideowl/fuse-audio-labs-vpre-376",
+    "cover": "https://avatars.githubusercontent.com/u/366173077?v=4",
+    "description": "Emulates vintage tube preamp saturation and EQ curves for tracking and mixing with the Windows build of Fuse Audio Labs Vpre 376."
+  },
+  {
+    "name": "waves-abbey-road-vinyl",
+    "slug": "waves-abbey-road-vinyl",
+    "creator": "sdkha7",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/sdkha7/waves-abbey-road-vinyl",
+    "cover": "https://avatars.githubusercontent.com/u/366896056?v=4",
+    "description": "Waves Abbey Road Vinyl is a plugin that emulates the vinyl record cutting and playback chain for adding warm analog character to mixes on Windows."
+  },
+  {
+    "name": "fuse-audio-labs-vpre-73",
+    "slug": "fuse-audio-labs-vpre-73",
+    "creator": "varundeshmukh43",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/varundeshmukh43/fuse-audio-labs-vpre-73",
+    "cover": "https://avatars.githubusercontent.com/u/366891965?v=4",
+    "description": "For mixing engineers, Fuse Audio Labs Vpre 73 is the Windows plugin that emulates a classic British preamp and EQ chain for tracking and mixing."
+  },
+  {
+    "name": "waves-api-560",
+    "slug": "waves-api-560",
+    "creator": "tanviteam7466",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/tanviteam7466/waves-api-560",
+    "cover": "https://avatars.githubusercontent.com/u/366191636?v=4",
+    "description": "For audio engineers mixing in a DAW, Waves Api 560 is the Windows plugin that emulates the classic 560 graphic equalizer with ten bands of API-style boost and cut."
+  },
+  {
+    "name": "uad-ampex-atr-102",
+    "slug": "uad-ampex-atr-102",
+    "creator": "richardson-quang1987",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/richardson-quang1987/uad-ampex-atr-102",
+    "cover": "https://avatars.githubusercontent.com/u/368602427?v=4",
+    "description": "Emulates tape saturation, wow and flutter, and repro EQ curves for mix playback and mastering on Windows with Uad Ampex Atr 102."
+  },
+  {
+    "name": "uad-studer-a800",
+    "slug": "uad-studer-a800",
+    "creator": "southplu5997",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/southplu5997/uad-studer-a800",
+    "cover": "https://avatars.githubusercontent.com/u/368600091?v=4",
+    "description": "For studio and home recordists, Uad Studer A800 is the Windows plugin that emulates the Studer A800 tape machine and adds its saturation and warmth to tracks."
+  },
+  {
+    "name": "antares-mic-mod-ex",
+    "slug": "antares-mic-mod-ex",
+    "creator": "vargaslukman6617",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/vargaslukman6617/antares-mic-mod-ex",
+    "cover": "https://avatars.githubusercontent.com/u/366876886?v=4",
+    "description": "Models and emulates classic and vintage microphone tones on recorded tracks with the Windows plugin Antares Mic Mod Ex."
+  },
+  {
+    "name": "eve-ng",
+    "slug": "eve-ng",
+    "creator": "martins9429",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/martins9429/eve-ng",
+    "cover": "https://avatars.githubusercontent.com/u/368626127?v=4",
+    "description": "Eve Ng is a self-hosted network emulator for building virtual network labs. Supports multi-vendor device images, topology design and lab sharing, with Windows client access."
+  },
+  {
+    "name": "gns3",
+    "slug": "gns3",
+    "creator": "joeborisov",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/joeborisov/gns3",
+    "cover": "https://avatars.githubusercontent.com/u/366184564?v=4",
+    "description": "GNS3 is an open-source network simulation platform used by network engineers and students, letting you design topologies and emulate real devices, with a Windows client for local labs."
+  },
+  {
+    "name": "securecrt",
+    "slug": "securecrt",
+    "creator": "castillojie155",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/castillojie155/securecrt",
+    "cover": "https://avatars.githubusercontent.com/u/366897048?v=4",
+    "description": "SecureCRT is a terminal emulator that connects to remote servers over SSH and Telnet and manages saved sessions and credentials."
+  },
+  {
+    "name": "native-instruments-vc-2a",
+    "slug": "native-instruments-vc-2a",
+    "creator": "Sototimur",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Sototimur/native-instruments-vc-2a",
+    "cover": "https://avatars.githubusercontent.com/u/366178722?v=4",
+    "description": "Models and emulates the optical compression behavior of vintage tube limiters with the Windows build of Native Instruments Vc 2A."
+  },
+  {
+    "name": "unicorn-engine",
+    "slug": "unicorn-engine",
+    "creator": "east-deep",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/east-deep/unicorn-engine",
+    "cover": "https://avatars.githubusercontent.com/u/366889408?v=4",
+    "description": "Unicorn Engine is a lightweight CPU emulator framework for binary analysis and reverse engineering. Supports multiple architectures, cross-platform builds for Windows, and bindings in Python, Rust and Java."
+  },
+  {
+    "name": ".github",
+    "slug": "github",
+    "creator": "DLSS-5-Swapper-Gen-Download",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/DLSS-5-Swapper-Gen-Download/.github",
+    "cover": "https://avatars.githubusercontent.com/u/368465660?v=4",
+    "description": "DLSS 5 Swapper is a Windows utility designed to simplify the installation, configuration, and management of NVIDIA DLSS 5 Neural Rendering in compatible PC games and supported emulators."
+  },
+  {
+    "name": "r-engine",
+    "slug": "r-engine",
+    "creator": "Anime-Vanguards",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Anime-Vanguards/r-engine",
+    "cover": "https://avatars.githubusercontent.com/u/178841309?v=4",
+    "description": "r-engine: an emulated engine that runs a Roblox game's own Luau offline: instances, signals, the scheduler, services and the 3D world"
+  },
+  {
+    "name": "borer",
+    "slug": "borer",
+    "creator": "borer-lol",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/borer-lol/borer",
+    "cover": "https://avatars.githubusercontent.com/u/369857912?v=4",
+    "description": "Blazing fast, Rust-based reverse engineering tool built for humans and AI. Next-generation binary analysis in pure Rust: desktop app, CLI and MCP server."
+  },
+  {
+    "name": "little-big-city-port-",
+    "slug": "little-big-city-port",
+    "creator": "Oficina-do-Berg",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Oficina-do-Berg/little-big-city-port-",
+    "cover": "https://avatars.githubusercontent.com/u/355128738?v=4",
+    "description": "Native Windows, Linux & macOS port + remaster layer for Little Big City (v4.0.8). Powered by Java 21 + LWJGL 3 (zero emulator) with GPU xBR HD upscaling, true widescreen, up to 240 FPS, smart multi-move & 1-click BYO-APK setup."
+  },
+  {
+    "name": "Blue",
+    "slug": "blue",
+    "creator": "mcbridet",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/mcbridet/Blue",
+    "cover": "https://avatars.githubusercontent.com/u/4342988?v=4",
+    "description": "A blazing-fast, feature-rich Apple Mac OS 8, 9 & Pippin runtime"
   }
 ]
