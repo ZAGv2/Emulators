@@ -46118,5 +46118,85 @@
     "url": "https://github.com/MormonFTP-hub/gt5-recomp",
     "cover": "https://avatars.githubusercontent.com/u/216790630?v=4",
     "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware."
+  },
+  {
+    "name": "topaz-gigapixel-ai-7",
+    "slug": "topaz-gigapixel-ai-7",
+    "creator": "best-deep-sand-402",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/best-deep-sand-402/topaz-gigapixel-ai-7",
+    "cover": "https://avatars.githubusercontent.com/u/369518709?v=4",
+    "description": "Topaz Gigapixel AI 7 is Topaz Labs' image upscaling software for Windows, rebuilding low-resolution photos at higher pixel counts with detail recovery and batch processing."
+  },
+  {
+    "name": "topaz-video-enhance-ai-4",
+    "slug": "topaz-video-enhance-ai-4",
+    "creator": "xuem1ller",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/xuem1ller/topaz-video-enhance-ai-4",
+    "cover": "https://avatars.githubusercontent.com/u/369398036?v=4",
+    "description": "Topaz Video Enhance Ai 4; AI video upscaling and restoration for Windows desktop; source-aware resizing to 4K and 8K, deinterlacing, denoise and sharpening passes. Post-production and archival restoration teams."
+  },
+  {
+    "name": "native-instruments-vari-comp",
+    "slug": "native-instruments-vari-comp",
+    "creator": "luopablo",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/luopablo/native-instruments-vari-comp",
+    "cover": "https://avatars.githubusercontent.com/u/369521643?v=4",
+    "description": "For mixing engineers, Native Instruments Vari Comp is the Windows plugin that emulates a vintage tube compressor for bus and track dynamics."
+  },
+  {
+    "name": "r86",
+    "slug": "r86",
+    "creator": "tcchen2026",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/tcchen2026/r86",
+    "cover": "https://avatars.githubusercontent.com/u/264924385?v=4",
+    "description": "A heavily optimized x86 emulator."
+  },
+  {
+    "name": "Samsung-Phone-Emulator",
+    "slug": "samsung-phone-emulator",
+    "creator": "reveny",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/reveny/Samsung-Phone-Emulator",
+    "cover": "https://avatars.githubusercontent.com/u/113244907?v=4",
+    "description": "A emulator that runs the samsung stock firmware of a phone without rom modifications."
+  },
+  {
+    "name": ".github",
+    "slug": "github",
+    "creator": "DLSS-5-Swapper-New-Gen",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/DLSS-5-Swapper-New-Gen/.github",
+    "cover": "https://avatars.githubusercontent.com/u/368478810?v=4",
+    "description": "DLSS 5 Swapper is a Windows utility designed to simplify the installation, configuration, and management of NVIDIA DLSS 5 Neural Rendering in compatible PC games and supported emulators."
+  },
+  {
+    "name": "ModAVD",
+    "slug": "modavd",
+    "creator": "ModAVD",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/ModAVD/ModAVD",
+    "cover": "https://avatars.githubusercontent.com/u/343958969?v=4",
+    "description": "Android emulator for Windows, built from AOSP Android Emulator 37.2.10 with patches / 基于 AOSP Android Emulator 37.2.10 的安卓模拟器"
+  },
+  {
+    "name": "ioBroker.hueemu",
+    "slug": "iobroker-hueemu",
+    "creator": "holomekc",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/holomekc/ioBroker.hueemu",
+    "cover": "https://avatars.githubusercontent.com/u/30546982?v=4",
+    "description": "This adapter allows to simulate a hue bridge with self created lights."
   }
 ]
