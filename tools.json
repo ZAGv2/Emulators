@@ -46198,5 +46198,15 @@
     "url": "https://github.com/holomekc/ioBroker.hueemu",
     "cover": "https://avatars.githubusercontent.com/u/30546982?v=4",
     "description": "This adapter allows to simulate a hue bridge with self created lights."
+  },
+  {
+    "name": "ube",
+    "slug": "ube",
+    "creator": "coye2",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/coye2/ube",
+    "cover": "https://avatars.githubusercontent.com/u/293159403?v=4",
+    "description": "Ube: GameCube emulator PWA for iPhone (GPLv2+, built on Dolphin/wasm-dolphin)"
   }
 ]
