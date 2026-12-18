@@ -46078,5 +46078,45 @@
     "url": "https://github.com/viper-mods/mod-in-game-tv",
     "cover": "https://avatars.githubusercontent.com/u/367163961?v=4",
     "description": "In-Game TV: Watch and play anything on Jason's TV and in-world TVs across Leonida: live desktop & emulator capture (PCSX2, RetroArch, PPSSPP, Dolphin, RPCS3, Chrome/YouTube/Twitch/Plex/Jellyfin, VLC)... | GTA VI (GTA 6) PC mod for VIper"
+  },
+  {
+    "name": "uad-1176-classic-limiter",
+    "slug": "uad-1176-classic-limiter",
+    "creator": "aramos04",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/aramos04/uad-1176-classic-limiter",
+    "cover": "https://avatars.githubusercontent.com/u/366899072?v=4",
+    "description": "Uad 1176 Classic Limiter is an audio plugin that emulates the FET compression of the original hardware for tracking and mixing on Windows."
+  },
+  {
+    "name": "uad-fairchild-670",
+    "slug": "uad-fairchild-670",
+    "creator": "jordansurya71",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/jordansurya71/uad-fairchild-670",
+    "cover": "https://avatars.githubusercontent.com/u/368626186?v=4",
+    "description": "For mixing and mastering engineers, Uad Fairchild 670 is the Windows plugin that emulates the Fairchild 670 stereo compressor and limiter."
+  },
+  {
+    "name": "uad-manley-massive-passive",
+    "slug": "uad-manley-massive-passive",
+    "creator": "branch-link-sync",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/branch-link-sync/uad-manley-massive-passive",
+    "cover": "https://avatars.githubusercontent.com/u/366884881?v=4",
+    "description": "For mastering engineers, Uad Manley Massive Passive is the Windows plugin that emulates the passive tube EQ and its broad tonal shaping controls."
+  },
+  {
+    "name": "gt5-recomp",
+    "slug": "gt5-recomp",
+    "creator": "MormonFTP-hub",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/MormonFTP-hub/gt5-recomp",
+    "cover": "https://avatars.githubusercontent.com/u/216790630?v=4",
+    "description": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware."
   }
 ]
