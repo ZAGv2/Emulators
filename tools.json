@@ -46218,5 +46218,15 @@
     "url": "https://github.com/openfugaku/openfugaku-tools",
     "cover": "https://avatars.githubusercontent.com/u/356721437?v=4",
     "description": "Fujifilm camera modification tools. DO NOT FLASH CUSTOM FIRMWARE TO YOUR CAMERA WITHOUT DUAL BOOTING FIRST"
+  },
+  {
+    "name": "native-instruments-vintage-compressors",
+    "slug": "native-instruments-vintage-compressors",
+    "creator": "Ayserogers",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Ayserogers/native-instruments-vintage-compressors",
+    "cover": "https://avatars.githubusercontent.com/u/369401228?v=4",
+    "description": "Emulates three classic studio compressors with sidechain filtering and parallel mix control in the Windows plugin suite Vintage Compressors."
   }
 ]
