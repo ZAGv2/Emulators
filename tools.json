@@ -46258,5 +46258,35 @@
     "url": "https://github.com/HelloClyde/BBK7980-emulator",
     "cover": "https://avatars.githubusercontent.com/u/12826558?v=4",
     "description": "步步高朗文 7980 模拟器，运行 V1.10 系统，支持真机布局键盘和 SDK 扫雷。"
+  },
+  {
+    "name": "launchbox-unified-emulator-setup",
+    "slug": "launchbox-unified-emulator-setup",
+    "creator": "alexkiddddd",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/alexkiddddd/launchbox-unified-emulator-setup",
+    "cover": "https://avatars.githubusercontent.com/u/148880908?v=4",
+    "description": "LaunchBox/Big Box plugin: one controller layout and display setup for RetroArch, Dolphin, PCSX2, Model 2, Supermodel and Ryujinx"
+  },
+  {
+    "name": "dolphin-mister-native",
+    "slug": "dolphin-mister-native",
+    "creator": "Bandmo",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Bandmo/dolphin-mister-native",
+    "cover": "https://avatars.githubusercontent.com/u/100718521?v=4",
+    "description": "Native port of the Dolphine GameCube emulator to work on the MiSTer FPGA"
+  },
+  {
+    "name": "EmuSync",
+    "slug": "emusync",
+    "creator": "Messy-Mess90",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Messy-Mess90/EmuSync",
+    "cover": "https://avatars.githubusercontent.com/u/370954434?v=4",
+    "description": "Wireless LAN emulator save sync for Android gaming handhelds (Peanuts, Eden, Azahar RF, Dolphin) with OTA updates."
   }
 ]
