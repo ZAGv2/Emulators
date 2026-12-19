@@ -46228,5 +46228,35 @@
     "url": "https://github.com/Ayserogers/native-instruments-vintage-compressors",
     "cover": "https://avatars.githubusercontent.com/u/369401228?v=4",
     "description": "Emulates three classic studio compressors with sidechain filtering and parallel mix control in the Windows plugin suite Vintage Compressors."
+  },
+  {
+    "name": "Quasarr",
+    "slug": "quasarr",
+    "creator": "rix1337",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/rix1337/Quasarr",
+    "cover": "https://avatars.githubusercontent.com/u/9930448?v=4",
+    "description": "Quasarr emulates a Newznab indexer and a SABnzbd download client so Radarr, Sonarr, Lidarr, and Magazarr can find releases and send them to JDownloader. It handles CAPTCHA-protected links, too. No NZBs, no torrents."
+  },
+  {
+    "name": ".github",
+    "slug": "github",
+    "creator": "DLSS-5-Swapper-Frame-Download",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/DLSS-5-Swapper-Frame-Download/.github",
+    "cover": "https://avatars.githubusercontent.com/u/368463677?v=4",
+    "description": "DLSS 5 Swapper is a Windows utility designed to simplify the installation, configuration, and management of NVIDIA DLSS 5 Neural Rendering in compatible PC games and supported emulators."
+  },
+  {
+    "name": "BBK7980-emulator",
+    "slug": "bbk7980-emulator",
+    "creator": "HelloClyde",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/HelloClyde/BBK7980-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/12826558?v=4",
+    "description": "步步高朗文 7980 模拟器，运行 V1.10 系统，支持真机布局键盘和 SDK 扫雷。"
   }
 ]
