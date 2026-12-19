@@ -46208,5 +46208,15 @@
     "url": "https://github.com/coye2/ube",
     "cover": "https://avatars.githubusercontent.com/u/293159403?v=4",
     "description": "Ube: GameCube emulator PWA for iPhone (GPLv2+, built on Dolphin/wasm-dolphin)"
+  },
+  {
+    "name": "openfugaku-tools",
+    "slug": "openfugaku-tools",
+    "creator": "openfugaku",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/openfugaku/openfugaku-tools",
+    "cover": "https://avatars.githubusercontent.com/u/356721437?v=4",
+    "description": "Fujifilm camera modification tools. DO NOT FLASH CUSTOM FIRMWARE TO YOUR CAMERA WITHOUT DUAL BOOTING FIRST"
   }
 ]
