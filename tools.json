@@ -46288,5 +46288,35 @@
     "url": "https://github.com/Messy-Mess90/EmuSync",
     "cover": "https://avatars.githubusercontent.com/u/370954434?v=4",
     "description": "Wireless LAN emulator save sync for Android gaming handhelds (Peanuts, Eden, Azahar RF, Dolphin) with OTA updates."
+  },
+  {
+    "name": "PS5_Mariachii",
+    "slug": "ps5-mariachii",
+    "creator": "mihawk-99",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/mihawk-99/PS5_Mariachii",
+    "cover": "https://avatars.githubusercontent.com/u/163614687?v=4",
+    "description": "Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project."
+  },
+  {
+    "name": "Behistun",
+    "slug": "behistun",
+    "creator": "pf67j9nwfh-web",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/pf67j9nwfh-web/Behistun",
+    "cover": "https://avatars.githubusercontent.com/u/334317731?v=4",
+    "description": "Behistun is a Mac OS X PowerPC application compatibility layer and emulator for macOS Golden Gate"
+  },
+  {
+    "name": "bloom",
+    "slug": "bloom",
+    "creator": "thexeondev",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/thexeondev/bloom",
+    "cover": "https://avatars.githubusercontent.com/u/149735250?v=4",
+    "description": "Client patch for the game Silver Palace, implemented to work with the Roze Server Emulator."
   }
 ]
