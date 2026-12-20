@@ -46318,5 +46318,15 @@
     "url": "https://github.com/thexeondev/bloom",
     "cover": "https://avatars.githubusercontent.com/u/149735250?v=4",
     "description": "Client patch for the game Silver Palace, implemented to work with the Roze Server Emulator."
+  },
+  {
+    "name": "wii-disc-selector",
+    "slug": "wii-disc-selector",
+    "creator": "BudSkywalker",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/BudSkywalker/wii-disc-selector",
+    "cover": "https://avatars.githubusercontent.com/u/14239403?v=4",
+    "description": "Wii disc selector channel for selecting a disc and rebooting dolphin emulator"
   }
 ]
