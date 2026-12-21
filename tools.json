@@ -46328,5 +46328,15 @@
     "url": "https://github.com/BudSkywalker/wii-disc-selector",
     "cover": "https://avatars.githubusercontent.com/u/14239403?v=4",
     "description": "Wii disc selector channel for selecting a disc and rebooting dolphin emulator"
+  },
+  {
+    "name": "felix86",
+    "slug": "felix86",
+    "creator": "felix86-emu",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/felix86-emu/felix86",
+    "cover": "https://avatars.githubusercontent.com/u/183723219?v=4",
+    "description": "Run x86 and x86-64 games on RISC‑V Linux"
   }
 ]
