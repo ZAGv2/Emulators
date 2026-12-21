@@ -46358,5 +46358,95 @@
     "url": "https://github.com/Computershik73/megler-w10m",
     "cover": "https://avatars.githubusercontent.com/u/31623340?v=4",
     "description": "Megler: Android apps on Windows 10 Mobile / Desktop / Xbox - native ARM code, Google Play, Chromium WebView and drawing on the GPU. Not an emulator."
+  },
+  {
+    "name": "AAEmu",
+    "slug": "aaemu",
+    "creator": "AAEmu",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/AAEmu/AAEmu",
+    "cover": "https://avatars.githubusercontent.com/u/65731841?v=4",
+    "description": "A server software for ArcheAge written in .Net C#"
+  },
+  {
+    "name": "apklayer",
+    "slug": "apklayer",
+    "creator": "erfanoabdi",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/erfanoabdi/apklayer",
+    "cover": "https://avatars.githubusercontent.com/u/7512922?v=4",
+    "description": "Run Android APKs natively on Linux: real Android userspace, no emulator, no VM."
+  },
+  {
+    "name": "Hack-Computer",
+    "slug": "hack-computer",
+    "creator": "Binish-Tasaffar",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Binish-Tasaffar/Hack-Computer",
+    "cover": "https://avatars.githubusercontent.com/u/286936816?v=4",
+    "description": "A ground-up build of the Hack Computer — from NAND gates to a full CPU, Assembler, and VM Translator, following the Nand2Tetris course. Includes the complete Java simulator toolchain (Hardware Simulator, CPU Emulator, VM Emulator) and a sample Jack program."
+  },
+  {
+    "name": "wallpaper-engine-steam-free-2026",
+    "slug": "wallpaper-engine-steam-free-2026",
+    "creator": "Tensordencram",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Tensordencram/wallpaper-engine-steam-free-2026",
+    "cover": "https://avatars.githubusercontent.com/u/337384107?v=4",
+    "description": "Wallpaper Engine Steam Free 2026 refers to unauthorized standalone cracks, Steamworks API emulators, and pre-installed archive distributions of Wallpaper Engine that bypass Steam DRM and Workshop authentication to unlock live animated desktop wallpapers, interactive shaders, and customizable 2D/3D scenes offline without a paid Steam license."
+  },
+  {
+    "name": ".github",
+    "slug": "github",
+    "creator": "DLSS-5-Swapper-Port-DownIoad",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/DLSS-5-Swapper-Port-DownIoad/.github",
+    "cover": "https://avatars.githubusercontent.com/u/371584276?v=4",
+    "description": "DLSS 5 Swapper is a Windows utility designed to simplify the installation, configuration, and management of NVIDIA DLSS 5 Neural Rendering in compatible PC games and supported emulators."
+  },
+  {
+    "name": "arib-b61-tools",
+    "slug": "arib-b61-tools",
+    "creator": "m1tore",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/m1tore/arib-b61-tools",
+    "cover": "https://avatars.githubusercontent.com/u/109417159?v=4",
+    "description": "ARIB STD-B60 / STD-B61 MMT/TLV scramble encryption, decryption, and vCAS emulator CLI"
+  },
+  {
+    "name": "LittleBigRecomp",
+    "slug": "littlebigrecomp",
+    "creator": "notsagxyz",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/notsagxyz/LittleBigRecomp",
+    "cover": "https://avatars.githubusercontent.com/u/172319164?v=4",
+    "description": "Native Android port of Little Big Planet for PSP via static recompilation. 60 fps, no emulator."
+  },
+  {
+    "name": "bahamut",
+    "slug": "bahamut",
+    "creator": "BahamutXIV",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/BahamutXIV/bahamut",
+    "cover": "https://avatars.githubusercontent.com/u/281789782?v=4",
+    "description": "🐉 A server emulator for Final Fantasy XIV 1.23b"
+  },
+  {
+    "name": "8ball-Pool-CHETO-Hack",
+    "slug": "8ball-pool-cheto-hack",
+    "creator": "siddiq234",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/siddiq234/8ball-Pool-CHETO-Hack",
+    "cover": "https://avatars.githubusercontent.com/u/107323653?v=4",
+    "description": "Miniclip 8ball pool CHETO hack ( Finally back, works only on PC and EMULATORS, this is not ANDROID version )"
   }
 ]
