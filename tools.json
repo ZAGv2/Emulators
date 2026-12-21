@@ -46338,5 +46338,25 @@
     "url": "https://github.com/felix86-emu/felix86",
     "cover": "https://avatars.githubusercontent.com/u/183723219?v=4",
     "description": "Run x86 and x86-64 games on RISC‑V Linux"
+  },
+  {
+    "name": "apksim",
+    "slug": "apksim",
+    "creator": "aglose",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/aglose/apksim",
+    "cover": "https://avatars.githubusercontent.com/u/7216340?v=4",
+    "description": "Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM."
+  },
+  {
+    "name": "megler-w10m",
+    "slug": "megler-w10m",
+    "creator": "Computershik73",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Computershik73/megler-w10m",
+    "cover": "https://avatars.githubusercontent.com/u/31623340?v=4",
+    "description": "Megler: Android apps on Windows 10 Mobile / Desktop / Xbox - native ARM code, Google Play, Chromium WebView and drawing on the GPU. Not an emulator."
   }
 ]
