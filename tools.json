@@ -46448,5 +46448,25 @@
     "url": "https://github.com/siddiq234/8ball-Pool-CHETO-Hack",
     "cover": "https://avatars.githubusercontent.com/u/107323653?v=4",
     "description": "Miniclip 8ball pool CHETO hack ( Finally back, works only on PC and EMULATORS, this is not ANDROID version )"
+  },
+  {
+    "name": "dolphin-plug-and-play",
+    "slug": "dolphin-plug-and-play",
+    "creator": "limbodacious",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/limbodacious/dolphin-plug-and-play",
+    "cover": "https://avatars.githubusercontent.com/u/309556430?v=4",
+    "description": "One-click setup for the Dolphin emulator on Windows: every controller gets a player by itself, plus ready-made settings for some games."
+  },
+  {
+    "name": "Battalion-Wars-2-Voxel-Editor",
+    "slug": "battalion-wars-2-voxel-editor",
+    "creator": "HypeVoxel",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/HypeVoxel/Battalion-Wars-2-Voxel-Editor",
+    "cover": "https://avatars.githubusercontent.com/u/341195433?v=4",
+    "description": "The Voxel Editor for Battalion Wars 2 Ultimate via the Dolphin emulator - make custom missions and levels"
   }
 ]
