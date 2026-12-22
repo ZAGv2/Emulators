@@ -46468,5 +46468,35 @@
     "url": "https://github.com/HypeVoxel/Battalion-Wars-2-Voxel-Editor",
     "cover": "https://avatars.githubusercontent.com/u/341195433?v=4",
     "description": "The Voxel Editor for Battalion Wars 2 Ultimate via the Dolphin emulator - make custom missions and levels"
+  },
+  {
+    "name": "ampr-emu-ng",
+    "slug": "ampr-emu-ng",
+    "creator": "quer3q",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/quer3q/ampr-emu-ng",
+    "cover": "https://avatars.githubusercontent.com/u/63728788?v=4",
+    "description": "Software emulator of the PS5 AMPR file APIs. Designed to run pkg, zstd, lz4 and plain folder game dumps"
+  },
+  {
+    "name": "Waiti-Linux",
+    "slug": "waiti-linux",
+    "creator": "paulneja",
+    "version": "...",
+    "console": "Linux",
+    "url": "https://github.com/paulneja/Waiti-Linux",
+    "cover": "https://avatars.githubusercontent.com/u/207793167?v=4",
+    "description": "Real Linux 7.2.4 running natively on the ESP32-S3's Xtensa cores (not emulated), with working WiFi and the chip's hardware RSA accelerator exposed to the Linux Crypto API and fork(). One flashable image; 16MB flash / 8MB PSRAM; NOMMU; STA-only."
+  },
+  {
+    "name": "RevolutionMobile",
+    "slug": "revolutionmobile",
+    "creator": "nosyliam",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/nosyliam/RevolutionMobile",
+    "cover": "https://avatars.githubusercontent.com/u/9064955?v=4",
+    "description": "Bee Swarm Simulator macro for Android. Free Roblox BSS macro for phones and tablets: gathers, makes honey and collects dispensers with no PC, no root and no emulator."
   }
 ]
