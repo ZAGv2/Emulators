@@ -46538,5 +46538,25 @@
     "url": "https://github.com/zavolo/capsula-backend-emulator",
     "cover": "https://avatars.githubusercontent.com/u/90477403?v=4",
     "description": "Облачный эмулятор сервера распознавание, навыки, авторизация колонки, TLS+DNS из коробки"
+  },
+  {
+    "name": "Nautic",
+    "slug": "nautic",
+    "creator": "StrikerRKT",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/StrikerRKT/Nautic",
+    "cover": "https://avatars.githubusercontent.com/u/47866113?v=4",
+    "description": "Bringing the Cubeboot experience to Dolphin Emulator."
+  },
+  {
+    "name": "dolphin-emulator",
+    "slug": "dolphin-emulator",
+    "creator": "PerceptionMythFind",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/PerceptionMythFind/dolphin-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/292491987?v=4",
+    "description": "Dolphin Emulator 5.1 automated deployment pipeline for seamless desktop software utility configuration in 2026."
   }
 ]
