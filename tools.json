@@ -46498,5 +46498,45 @@
     "url": "https://github.com/nosyliam/RevolutionMobile",
     "cover": "https://avatars.githubusercontent.com/u/9064955?v=4",
     "description": "Bee Swarm Simulator macro for Android. Free Roblox BSS macro for phones and tablets: gathers, makes honey and collects dispensers with no PC, no root and no emulator."
+  },
+  {
+    "name": "gta6-kytyps5-private-build",
+    "slug": "gta6-kytyps5-private-build",
+    "creator": "LegendaryFreighter",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/LegendaryFreighter/gta6-kytyps5-private-build",
+    "cover": "https://avatars.githubusercontent.com/u/338456630?v=4",
+    "description": "GTA6 KytyPS5 Private Build refers to unofficial, unreleased local forks and experimental development branches of the open-source PlayStation 5 emulator KytyPS5 aimed at translating the decrypted PS5 game dump of Grand Theft Auto VI onto Windows PCs"
+  },
+  {
+    "name": "LittleBigPlanetHub",
+    "slug": "littlebigplanethub",
+    "creator": "MrPinguimBr",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/MrPinguimBr/LittleBigPlanetHub",
+    "cover": "https://avatars.githubusercontent.com/u/136929716?v=4",
+    "description": "Little big planet hub is a recompilation collection for Little Big Planet 1 / 2 and 3 to be played on your computer without the necessities of the RPCS3 Emulator"
+  },
+  {
+    "name": "a5000-cfw",
+    "slug": "a5000-cfw",
+    "creator": "Oein",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Oein/a5000-cfw",
+    "cover": "https://avatars.githubusercontent.com/u/62917247?v=4",
+    "description": "Sony α5000 (ILCE-5000) custom camera UI — replace the stock UI with a simpler one while keeping all features and Sony's imaging engine. Brick-risk-zero (RAM-only). Monorepo: emulator, route-b injected UI, RE docs."
+  },
+  {
+    "name": "capsula-backend-emulator",
+    "slug": "capsula-backend-emulator",
+    "creator": "zavolo",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/zavolo/capsula-backend-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/90477403?v=4",
+    "description": "Облачный эмулятор сервера распознавание, навыки, авторизация колонки, TLS+DNS из коробки"
   }
 ]
