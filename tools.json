@@ -46558,5 +46558,15 @@
     "url": "https://github.com/PerceptionMythFind/dolphin-emulator",
     "cover": "https://avatars.githubusercontent.com/u/292491987?v=4",
     "description": "Dolphin Emulator 5.1 automated deployment pipeline for seamless desktop software utility configuration in 2026."
+  },
+  {
+    "name": "K2XPC",
+    "slug": "k2xpc",
+    "creator": "dodoflump",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/dodoflump/K2XPC",
+    "cover": "https://avatars.githubusercontent.com/u/57812607?v=4",
+    "description": "Killzone 2 running natively on Windows, built on your PC from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign and Skirmish, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files."
   }
 ]
