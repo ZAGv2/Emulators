@@ -46568,5 +46568,335 @@
     "url": "https://github.com/dodoflump/K2XPC",
     "cover": "https://avatars.githubusercontent.com/u/57812607?v=4",
     "description": "Killzone 2 running natively on Windows, built on your PC from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign and Skirmish, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files."
+  },
+  {
+    "name": "arturia-rev-spring-636",
+    "slug": "arturia-rev-spring-636",
+    "creator": "deployrepolink1",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/deployrepolink1/arturia-rev-spring-636",
+    "cover": "https://avatars.githubusercontent.com/u/372001720?v=4",
+    "description": "Emulates vintage spring reverb and valve tone with adjustable decay, drive and wet/dry mix in the Windows plugin Rev Spring 636."
+  },
+  {
+    "name": "arturia-farfisa-v",
+    "slug": "arturia-farfisa-v",
+    "creator": "aminata-pinto",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/aminata-pinto/arturia-farfisa-v",
+    "cover": "https://avatars.githubusercontent.com/u/372002972?v=4",
+    "description": "Arturia Farfisa V is a combo organ plugin that emulates the classic 1960s Italian transistor organ sound inside your DAW."
+  },
+  {
+    "name": "arturia-emulator-ii-v",
+    "slug": "arturia-emulator-ii-v",
+    "creator": "Minhbailey",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Minhbailey/arturia-emulator-ii-v",
+    "cover": "https://avatars.githubusercontent.com/u/372029455?v=4",
+    "description": "Arturia Emulator II V is a software sampler instrument plugin for Windows. Supports Emulator II sample playback, vintage 8-bit DAC character and a multi-track sequencer."
+  },
+  {
+    "name": "plugin-alliance-brainworx-bx-console-ssl-4000-g",
+    "slug": "plugin-alliance-brainworx-bx-console-ssl-4000-g",
+    "creator": "Labs-pro",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g",
+    "cover": "https://avatars.githubusercontent.com/u/372015197?v=4",
+    "description": "Brainworx bx Console SSL 4000 G is an audio plugin that emulates the SSL 4000 G mixing console's channel strip for tracking and mixing sessions."
+  },
+  {
+    "name": "softube-tube-tech-eq-1a",
+    "slug": "softube-tube-tech-eq-1a",
+    "creator": "barbarasharma",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/barbarasharma/softube-tube-tech-eq-1a",
+    "cover": "https://avatars.githubusercontent.com/u/372013414?v=4",
+    "description": "For mixing engineers, Softube Tube Tech EQ 1a is the Windows plugin that emulates the passive tube equalizer's band controls for tonal shaping."
+  },
+  {
+    "name": "relab-lx480-essentials",
+    "slug": "relab-lx480-essentials",
+    "creator": "BUILDREAL",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/BUILDREAL/relab-lx480-essentials",
+    "cover": "https://avatars.githubusercontent.com/u/372016320?v=4",
+    "description": "Relab Lx480 Essentials is a reverb plugin emulating the Lexicon 480L for Windows. Includes 3 reverb algorithms, adjustable decay times and a simplified control interface."
+  },
+  {
+    "name": "waves-reel-adt",
+    "slug": "waves-reel-adt",
+    "creator": "q1ang2005",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/q1ang2005/waves-reel-adt",
+    "cover": "https://avatars.githubusercontent.com/u/372027004?v=4",
+    "description": "Waves Reel ADT recreates the company's classic tape double-tracking effect for Windows, emulating Abbey Road's automatic double tracker with paired tape and modulation controls for vocal and instrument widening."
+  },
+  {
+    "name": "waves-cla-3a",
+    "slug": "waves-cla-3a",
+    "creator": "jorgep3terson2008",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/jorgep3terson2008/waves-cla-3a",
+    "cover": "https://avatars.githubusercontent.com/u/372023798?v=4",
+    "description": "For mixing engineers, Waves CLA 3a is the Windows compressor plugin that emulates Chris Lord-Alge's signature compression on vocals and drums."
+  },
+  {
+    "name": "arturia-cs-80-v",
+    "slug": "arturia-cs-80-v",
+    "creator": "galinateixeira",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/galinateixeira/arturia-cs-80-v",
+    "cover": "https://avatars.githubusercontent.com/u/372014261?v=4",
+    "description": "Emulates the classic analog polysynth architecture with dual oscillators, modulation matrix and 32-voice polyphony in the Windows plugin Arturia CS-80 V."
+  },
+  {
+    "name": "gforce-minimonsta-2",
+    "slug": "gforce-minimonsta-2",
+    "creator": "busrajiang",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/busrajiang/gforce-minimonsta-2",
+    "cover": "https://avatars.githubusercontent.com/u/372004042?v=4",
+    "description": "For synth programmers and sound designers, Gforce Minimonsta 2 emulates the Minimoog Model D with a modular control set for building custom patches."
+  },
+  {
+    "name": "cherry-audio-memorymode",
+    "slug": "cherry-audio-memorymode",
+    "creator": "mahmoud-rastogi",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/mahmoud-rastogi/cherry-audio-memorymode",
+    "cover": "https://avatars.githubusercontent.com/u/371992026?v=4",
+    "description": "Emulates classic analog polysynth tones with dual oscillators, filters and chorus in the Windows plugin Cherry Audio Memorymode."
+  },
+  {
+    "name": "arturia-pre-v76",
+    "slug": "arturia-pre-v76",
+    "creator": "cynthial86",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/cynthial86/arturia-pre-v76",
+    "cover": "https://avatars.githubusercontent.com/u/371987626?v=4",
+    "description": "Emulates tube preamp warmth, saturation and EQ shaping on recorded tracks in the Windows audio plugin Arturia Pre V76."
+  },
+  {
+    "name": "arturia-piano-v",
+    "slug": "arturia-piano-v",
+    "creator": "Carlsystems2",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Carlsystems2/arturia-piano-v",
+    "cover": "https://avatars.githubusercontent.com/u/372025455?v=4",
+    "description": "Emulates acoustic, electric and vintage stage pianos with physical modeling and per-note tuning in the Windows plugin Arturia Piano V."
+  },
+  {
+    "name": "cherry-audio-gx-80",
+    "slug": "cherry-audio-gx-80",
+    "creator": "korkmazelena",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/korkmazelena/cherry-audio-gx-80",
+    "cover": "https://avatars.githubusercontent.com/u/371991845?v=4",
+    "description": "For synth collectors, Cherry Audio Gx 80 emulates the Roland GX-80 style polyphonic analog instrument with vintage modulation routing on Windows."
+  },
+  {
+    "name": "waves-api-550b",
+    "slug": "waves-api-550b",
+    "creator": "michellerocha1986",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/michellerocha1986/waves-api-550b",
+    "cover": "https://avatars.githubusercontent.com/u/369608121?v=4",
+    "description": "Waves API 550b is an audio plugin that emulates the 550b 4-band equalizer for shaping tone on individual tracks and busses."
+  },
+  {
+    "name": "universal-audio-friedman-be-100",
+    "slug": "universal-audio-friedman-be-100",
+    "creator": "longwolf75",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/longwolf75/universal-audio-friedman-be-100",
+    "cover": "https://avatars.githubusercontent.com/u/371990088?v=4",
+    "description": "For guitarists and studio engineers, Universal Audio Friedman Be 100 emulates the Friedman BE-100 tube amp in a plugin, capturing its overdriven tone and cabinet response."
+  },
+  {
+    "name": "universal-audio-galaxy-tape-echo",
+    "slug": "universal-audio-galaxy-tape-echo",
+    "creator": "akash-reyes15",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/akash-reyes15/universal-audio-galaxy-tape-echo",
+    "cover": "https://avatars.githubusercontent.com/u/371990468?v=4",
+    "description": "For studio engineers and guitarists, Universal Audio Galaxy Tape Echo emulates vintage tape delay hardware in a plugin with authentic wobble and saturation."
+  },
+  {
+    "name": "plugin-alliance-brainworx-bx-console-amek-9099",
+    "slug": "plugin-alliance-brainworx-bx-console-amek-9099",
+    "creator": "mikhailfreitas05",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099",
+    "cover": "https://avatars.githubusercontent.com/u/371992666?v=4",
+    "description": "For mixing engineers, Plugin Alliance Brainworx bx Console Amek 9099 emulates the Amek 9099 analog console channel strip for Windows."
+  },
+  {
+    "name": "plugin-alliance-ampeg-svt-3-pro",
+    "slug": "plugin-alliance-ampeg-svt-3-pro",
+    "creator": "codefastbuild2000",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro",
+    "cover": "https://avatars.githubusercontent.com/u/372008715?v=4",
+    "description": "For bassists tracking rock and metal tones, Plugin Alliance Ampeg SVT 3 Pro emulates the classic tube bass amp and its driven EQ in a Windows plugin."
+  },
+  {
+    "name": "universal-audio-oxide-tape-recorder",
+    "slug": "universal-audio-oxide-tape-recorder",
+    "creator": "NavarroGiang",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/NavarroGiang/universal-audio-oxide-tape-recorder",
+    "cover": "https://avatars.githubusercontent.com/u/371984902?v=4",
+    "description": "Emulates reel-to-reel tape saturation, wow, flutter and harmonic coloration in the Windows plugin Universal Audio Oxide Tape Recorder."
+  },
+  {
+    "name": "universal-audio-pultec-hlf-3c",
+    "slug": "universal-audio-pultec-hlf-3c",
+    "creator": "kartikagarwal2000",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/kartikagarwal2000/universal-audio-pultec-hlf-3c",
+    "cover": "https://avatars.githubusercontent.com/u/372023332?v=4",
+    "description": "For mixing engineers, Universal Audio Pultec HLF-3C is the plugin that emulates the passive high and low frequency filter for tonal shaping on Windows."
+  },
+  {
+    "name": "arturia-v-collection-10",
+    "slug": "arturia-v-collection-10",
+    "creator": "cachelab330",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/cachelab330/arturia-v-collection-10",
+    "cover": "https://avatars.githubusercontent.com/u/371970744?v=4",
+    "description": "Models and edits vintage analog synthesizers and keyboards with emulated circuits and presets in Arturia V Collection 10."
+  },
+  {
+    "name": "arturia-comp-diode-609",
+    "slug": "arturia-comp-diode-609",
+    "creator": "link-app09",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/link-app09/arturia-comp-diode-609",
+    "cover": "https://avatars.githubusercontent.com/u/372028669?v=4",
+    "description": "Arturia Comp Diode 609 is a compressor plugin that emulates the vintage diode-bridge circuit to add punch and glue to mixes and individual tracks."
+  },
+  {
+    "name": "universal-audio-thermionic-culture-vulture",
+    "slug": "universal-audio-thermionic-culture-vulture",
+    "creator": "manojh3670",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/manojh3670/universal-audio-thermionic-culture-vulture",
+    "cover": "https://avatars.githubusercontent.com/u/371982392?v=4",
+    "description": "For mixing and mastering engineers, Thermionic Culture Vulture emulates the analog saturation and harmonic distortion of the original valve unit."
+  },
+  {
+    "name": "arturia-comp-tube-sta",
+    "slug": "arturia-comp-tube-sta",
+    "creator": "Lab-winD-true",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Lab-winD-true/arturia-comp-tube-sta",
+    "cover": "https://avatars.githubusercontent.com/u/372008230?v=4",
+    "description": "For mixing and mastering engineers, Arturia Comp Tube Sta emulates vintage tube compression on tracks and buses with gain reduction metering and sidechain filtering."
+  },
+  {
+    "name": "arturia-pre-trida",
+    "slug": "arturia-pre-trida",
+    "creator": "debuglogicleaf",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/debuglogicleaf/arturia-pre-trida",
+    "cover": "https://avatars.githubusercontent.com/u/372006858?v=4",
+    "description": "Arturia Pre Trida is a plugin that emulates the preamp stage of vintage studio gear to add analog coloration to recorded tracks."
+  },
+  {
+    "name": "universal-audio-fairchild-670",
+    "slug": "universal-audio-fairchild-670",
+    "creator": "lata1985",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/lata1985/universal-audio-fairchild-670",
+    "cover": "https://avatars.githubusercontent.com/u/371988529?v=4",
+    "description": "For mixing engineers, Universal Audio Fairchild 670 emulates the vintage tube compressor and limiter with authentic transformer and tube behavior on Windows."
+  },
+  {
+    "name": "universal-audio-manley-variable-mu-compressor",
+    "slug": "universal-audio-manley-variable-mu-compressor",
+    "creator": "rachel-design3130",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/rachel-design3130/universal-audio-manley-variable-mu-compressor",
+    "cover": "https://avatars.githubusercontent.com/u/371985610?v=4",
+    "description": "For mixing engineers, Universal Audio Manley Variable Mu Compressor is the Windows plugin that emulates the classic tube limiter for bus and mastering compression."
+  },
+  {
+    "name": "cherry-audio-dco-106",
+    "slug": "cherry-audio-dco-106",
+    "creator": "Oleg-walker",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Oleg-walker/cherry-audio-dco-106",
+    "cover": "https://avatars.githubusercontent.com/u/372028579?v=4",
+    "description": "Cherry Audio Dco 106 is a software recreation of the Juno-106 analog synthesizer that emulates its DCO oscillators and chorus in a DAW."
+  },
+  {
+    "name": "relab-lx480-complete",
+    "slug": "relab-lx480-complete",
+    "creator": "Loric56",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Loric56/relab-lx480-complete",
+    "cover": "https://avatars.githubusercontent.com/u/371985566?v=4",
+    "description": "Relab Lx480 Complete is a reverb plugin that emulates the Lexicon 480L hardware unit for mixing and mastering on Windows."
+  },
+  {
+    "name": "AzureEventGridSimulator",
+    "slug": "azureeventgridsimulator",
+    "creator": "pm7y",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/pm7y/AzureEventGridSimulator",
+    "cover": "https://avatars.githubusercontent.com/u/3075792?v=4",
+    "description": "Local Azure Event Grid emulator (simulator) for development and testing. HTTPS topics with webhook, Service Bus, Storage Queue and Event Hubs subscribers, filtering, retries and a dashboard. Works with the Azure.Messaging.EventGrid SDK."
+  },
+  {
+    "name": "softube-tube-tech-cl-1b-mk-ii",
+    "slug": "softube-tube-tech-cl-1b-mk-ii",
+    "creator": "jimenezlaura9",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/jimenezlaura9/softube-tube-tech-cl-1b-mk-ii",
+    "cover": "https://avatars.githubusercontent.com/u/371998193?v=4",
+    "description": "For mixing engineers, Softube Tube-Tech CL 1B Mk II is the Windows plugin that emulates the classic optical compressor for vocals and bus processing."
+  },
+  {
+    "name": "LittleBigRecomp",
+    "slug": "littlebigrecomp",
+    "creator": "notsaggs",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/notsaggs/LittleBigRecomp",
+    "cover": "https://avatars.githubusercontent.com/u/172319164?v=4",
+    "description": "Native Android port of Little Big Planet for PSP via static recompilation. 60 fps, no emulator."
   }
 ]
