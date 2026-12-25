@@ -46998,5 +46998,35 @@
     "url": "https://github.com/loud-star-commit3/softube-marshall-silver-jubilee-2555",
     "cover": "https://avatars.githubusercontent.com/u/372026021?v=4",
     "description": "For guitarists recording at home, Softube Marshall Silver Jubilee 2555 is the Windows plugin that emulates the 2555 amp's overdrive and EQ."
+  },
+  {
+    "name": "PS5SX3",
+    "slug": "ps5sx3",
+    "creator": "Swordpdf",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Swordpdf/PS5SX3",
+    "cover": "https://avatars.githubusercontent.com/u/201261494?v=4",
+    "description": "Unofficial port of the RPCS3 PS3 emulator to a jailbroken PS5 (work in progress). Not affiliated with RPCS3 or Sony."
+  },
+  {
+    "name": "BlueOrb",
+    "slug": "blueorb",
+    "creator": "Louka2b",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Louka2b/BlueOrb",
+    "cover": "https://avatars.githubusercontent.com/u/125206234?v=4",
+    "description": "Native PC port of Pokémon Alpha Sapphire & Omega Ruby for Windows, macOS & Linux/Steam Deck — static AOT recompilation with 4K HD, true Ultrawide, mods manager (GameBanana), version exclusives & Update 1.4. No emulator, no ROM included."
+  },
+  {
+    "name": "blizzless-extended",
+    "slug": "blizzless-extended",
+    "creator": "Mateleo",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Mateleo/blizzless-extended",
+    "cover": "https://avatars.githubusercontent.com/u/25607142?v=4",
+    "description": "Blizzless Extended: a Diablo III 2.8.0 server for Linux, Windows and Docker, with the whole campaign playable"
   }
 ]
