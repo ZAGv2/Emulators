@@ -46898,5 +46898,105 @@
     "url": "https://github.com/notsaggs/LittleBigRecomp",
     "cover": "https://avatars.githubusercontent.com/u/172319164?v=4",
     "description": "Native Android port of Little Big Planet for PSP via static recompilation. 60 fps, no emulator."
+  },
+  {
+    "name": "waves-kramer-hls-channel",
+    "slug": "waves-kramer-hls-channel",
+    "creator": "northsdkhigh",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/northsdkhigh/waves-kramer-hls-channel",
+    "cover": "https://avatars.githubusercontent.com/u/371986389?v=4",
+    "description": "Emulates analog channel strip tone with input drive, EQ and output level controls in the Waves Kramer Hls Channel plugin."
+  },
+  {
+    "name": "gforce-virtual-string-machine-3",
+    "slug": "gforce-virtual-string-machine-3",
+    "creator": "adamsboris27",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/adamsboris27/gforce-virtual-string-machine-3",
+    "cover": "https://avatars.githubusercontent.com/u/372029324?v=4",
+    "description": "Emulates vintage string machines with dual-layer blending and per-layer editing in the Windows app Gforce Virtual String Machine 3."
+  },
+  {
+    "name": "softube-tape",
+    "slug": "softube-tape",
+    "creator": "nadezhdabutler",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/nadezhdabutler/softube-tape",
+    "cover": "https://avatars.githubusercontent.com/u/371994571?v=4",
+    "description": "Emulates classic studio tape saturation, compression and wow and flutter on tracks and buses in the Windows plug-in Softube Tape."
+  },
+  {
+    "name": "waves-maserati-hmx",
+    "slug": "waves-maserati-hmx",
+    "creator": "MergeCode4689",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/MergeCode4689/waves-maserati-hmx",
+    "cover": "https://avatars.githubusercontent.com/u/371980714?v=4",
+    "description": "For music producers mixing in Waves Maserati HMX, this audio plugin emulates classic tube hardware compression on Windows tracks."
+  },
+  {
+    "name": "waves-puigtec-meq5",
+    "slug": "waves-puigtec-meq5",
+    "creator": "Lindabarnes1999",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Lindabarnes1999/waves-puigtec-meq5",
+    "cover": "https://avatars.githubusercontent.com/u/371998674?v=4",
+    "description": "For mixing engineers, Waves Puigtec Meq5 is the Windows plugin that emulates the classic Pultec passive EQ for tonal shaping."
+  },
+  {
+    "name": "ik-multimedia-t-racks-5",
+    "slug": "ik-multimedia-t-racks-5",
+    "creator": "abdullahdo04",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/abdullahdo04/ik-multimedia-t-racks-5",
+    "cover": "https://avatars.githubusercontent.com/u/371988843?v=4",
+    "description": "For mixing and mastering engineers, IK Multimedia T Racks 5 is the Windows suite that emulates analog outboard gear for processing audio tracks."
+  },
+  {
+    "name": "soundtoys-little-plate",
+    "slug": "soundtoys-little-plate",
+    "creator": "clismallcore",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/clismallcore/soundtoys-little-plate",
+    "cover": "https://avatars.githubusercontent.com/u/371967213?v=4",
+    "description": "Emulates vintage plate reverb with analog-modeled decay and modulation in the Windows audio plugin Soundtoys Little Plate."
+  },
+  {
+    "name": "u-he-repro-5",
+    "slug": "u-he-repro-5",
+    "creator": "mauricio-ellis-99",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/mauricio-ellis-99/u-he-repro-5",
+    "cover": "https://avatars.githubusercontent.com/u/372001241?v=4",
+    "description": "Emulates the classic 1970s analog polysynth with dual oscillators and resonant filters in the Windows plugin u-he Repro 5."
+  },
+  {
+    "name": "waves-j37-tape",
+    "slug": "waves-j37-tape",
+    "creator": "kyle-labs34",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/kyle-labs34/waves-j37-tape",
+    "cover": "https://avatars.githubusercontent.com/u/372025685?v=4",
+    "description": "For mixing and mastering engineers, Waves J37 Tape emulates the vintage Abbey Road tape machine to add saturation, wow, and flutter to recorded tracks."
+  },
+  {
+    "name": "softube-marshall-silver-jubilee-2555",
+    "slug": "softube-marshall-silver-jubilee-2555",
+    "creator": "loud-star-commit3",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/loud-star-commit3/softube-marshall-silver-jubilee-2555",
+    "cover": "https://avatars.githubusercontent.com/u/372026021?v=4",
+    "description": "For guitarists recording at home, Softube Marshall Silver Jubilee 2555 is the Windows plugin that emulates the 2555 amp's overdrive and EQ."
   }
 ]
