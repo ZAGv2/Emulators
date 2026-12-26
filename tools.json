@@ -47028,5 +47028,45 @@
     "url": "https://github.com/Mateleo/blizzless-extended",
     "cover": "https://avatars.githubusercontent.com/u/25607142?v=4",
     "description": "Blizzless Extended: a Diablo III 2.8.0 server for Linux, Windows and Docker, with the whole campaign playable"
+  },
+  {
+    "name": "dolphin_modification",
+    "slug": "dolphin-modification",
+    "creator": "luanlirha01",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/luanlirha01/dolphin_modification",
+    "cover": "https://avatars.githubusercontent.com/u/312036463?v=4",
+    "description": "dolphin emulator mais a sua cara, com varias opções de customização"
+  },
+  {
+    "name": "dolphin-xr",
+    "slug": "dolphin-xr",
+    "creator": "SDNick484",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/SDNick484/dolphin-xr",
+    "cover": "https://avatars.githubusercontent.com/u/1127798?v=4",
+    "description": "Play Nintendo GameCube and Wii games in stereoscopic 3D on XR glasses (VITURE, XREAL) with the Dolphin emulator on Linux"
+  },
+  {
+    "name": "nisheta-anty",
+    "slug": "nisheta-anty",
+    "creator": "sbvxcdeqw1",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/sbvxcdeqw1/nisheta-anty",
+    "cover": "https://avatars.githubusercontent.com/u/332615692?v=4",
+    "description": "NishetaAnty - anti-detect browser launcher (Tauri 2 + React + Rust). Fork of ShardBrowser Launcher with Android emulator droidification, Dolphin import, NodeMaven proxy targeting."
+  },
+  {
+    "name": "PPCCSSXX6",
+    "slug": "ppccssxx6",
+    "creator": "FeelFried",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/FeelFried/PPCCSSXX6",
+    "cover": "https://avatars.githubusercontent.com/u/81622890?v=4",
+    "description": "PCSX2 emulator on Game VI TV"
   }
 ]
