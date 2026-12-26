@@ -47088,5 +47088,25 @@
     "url": "https://github.com/BlizzHacker/romarr",
     "cover": "https://avatars.githubusercontent.com/u/272658442?v=4",
     "description": "The *arr for games across 80+ retro, console & PC platforms — DAT checks, 171 sandboxed plugins, backlog & Steam Deck/ProtonDB, and native Docker/Windows/iOS/macOS/Android apps."
+  },
+  {
+    "name": "ratnes",
+    "slug": "ratnes",
+    "creator": "mikolalysenko",
+    "version": "...",
+    "console": "Nintendo Entertainment System",
+    "url": "https://github.com/mikolalysenko/ratnes",
+    "cover": "https://avatars.githubusercontent.com/u/231686?v=4",
+    "description": "A hardware-accurate NES emulator in Rattle that doubles as a formal semantics of the console. We have nintendo at home."
+  },
+  {
+    "name": "bmw-cic-emulator",
+    "slug": "bmw-cic-emulator",
+    "creator": "isaacrivas10",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/isaacrivas10/bmw-cic-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/30851038?v=4",
+    "description": "a real and complete emulation framework of the CIC system built as bench for development"
   }
 ]
