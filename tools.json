@@ -47068,5 +47068,25 @@
     "url": "https://github.com/FeelFried/PPCCSSXX6",
     "cover": "https://avatars.githubusercontent.com/u/81622890?v=4",
     "description": "PCSX2 emulator on Game VI TV"
+  },
+  {
+    "name": "Arcade-Learning-Environment",
+    "slug": "arcade-learning-environment",
+    "creator": "Farama-Foundation",
+    "version": "...",
+    "console": "Arcade",
+    "url": "https://github.com/Farama-Foundation/Arcade-Learning-Environment",
+    "cover": "https://avatars.githubusercontent.com/u/62961550?v=4",
+    "description": "A simple framework that allows researchers and hobbyists to develop AI agents for Atari 2600 games"
+  },
+  {
+    "name": "romarr",
+    "slug": "romarr",
+    "creator": "BlizzHacker",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/BlizzHacker/romarr",
+    "cover": "https://avatars.githubusercontent.com/u/272658442?v=4",
+    "description": "The *arr for games across 80+ retro, console & PC platforms — DAT checks, 171 sandboxed plugins, backlog & Steam Deck/ProtonDB, and native Docker/Windows/iOS/macOS/Android apps."
   }
 ]
