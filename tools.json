@@ -47108,5 +47108,45 @@
     "url": "https://github.com/isaacrivas10/bmw-cic-emulator",
     "cover": "https://avatars.githubusercontent.com/u/30851038?v=4",
     "description": "a real and complete emulation framework of the CIC system built as bench for development"
+  },
+  {
+    "name": "Dolphin-Emulator",
+    "slug": "dolphin-emulator",
+    "creator": "sjzhykkevin",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/sjzhykkevin/Dolphin-Emulator",
+    "cover": "https://avatars.githubusercontent.com/u/145981315?v=4",
+    "description": "Dolphin-Emulator 2612 desktop GameCube and Wii runtime companion in C++20 with Vulkan/Direct3D 12 profile checks, JIT cache tuning, RetroAchievements audio, and NetPlay presets."
+  },
+  {
+    "name": "dolphin-emulator-nightly",
+    "slug": "dolphin-emulator-nightly",
+    "creator": "krisna817",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/krisna817/dolphin-emulator-nightly",
+    "cover": "https://avatars.githubusercontent.com/u/373983202?v=4",
+    "description": "Dolphin Emulator Nightly; open-source GameCube and Wii emulator for Windows desktop; JIT recompilation, memory card management and netplay support. Retro gaming enthusiasts."
+  },
+  {
+    "name": "dolphin-blood",
+    "slug": "dolphin-blood",
+    "creator": "iheanyi",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/iheanyi/dolphin-blood",
+    "cover": "https://avatars.githubusercontent.com/u/956631?v=4",
+    "description": "An experimental port of the Dolphin GameCube emulator to Blood, with an Android app. Work in progress."
+  },
+  {
+    "name": "launchbox-premium",
+    "slug": "launchbox-premium",
+    "creator": "Dorothy-santos",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Dorothy-santos/launchbox-premium",
+    "cover": "https://avatars.githubusercontent.com/u/373980225?v=4",
+    "description": "Launchbox Premium is a game launcher and library manager for Windows. Includes emulator frontend integration, box art scraping and Big Box controller navigation."
   }
 ]
