@@ -47168,5 +47168,35 @@
     "url": "https://github.com/chavder-1st/BMW-CIC-Emulator",
     "cover": "https://avatars.githubusercontent.com/u/92219935?v=4",
     "description": "Chavder CIC is an independent BMW CIC desktop simulator for Apple silicon Macs. Explore the menus, simulate vehicle data and test optional JSON extensions. No firmware or vehicle connection required."
+  },
+  {
+    "name": "Dolphin-Emulator",
+    "slug": "dolphin-emulator",
+    "creator": "dolphin-wii-u",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/dolphin-wii-u/Dolphin-Emulator",
+    "cover": "https://avatars.githubusercontent.com/u/145981315?v=4",
+    "description": "Dolphin-Emulator 2612 desktop GameCube and Wii runtime companion in C++20 with Vulkan/Direct3D 12 profile checks, JIT cache tuning, RetroAchievements audio, and NetPlay presets."
+  },
+  {
+    "name": "ThePolarExpressTrainer",
+    "slug": "thepolarexpresstrainer",
+    "creator": "cjtrojan3",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/cjtrojan3/ThePolarExpressTrainer",
+    "cover": "https://avatars.githubusercontent.com/u/31742052?v=4",
+    "description": "Trainer to move you to any level within The Polar Express (Gamecube) for speedrun practice purposes. Requires Dolphin emulator and a running copy of the game to attach to."
+  },
+  {
+    "name": "slate-ps2",
+    "slug": "slate-ps2",
+    "creator": "BrAnDoN-sudo",
+    "version": "...",
+    "console": "PlayStation 2",
+    "url": "https://github.com/BrAnDoN-sudo/slate-ps2",
+    "cover": "https://avatars.githubusercontent.com/u/69827653?v=4",
+    "description": "Sleek, minimalist cross-platform PS2 emulator frontend (Android + Windows) with modular ARMSX2 and PCSX2 core architecture. GPL-3.0."
   }
 ]
