@@ -47148,5 +47148,25 @@
     "url": "https://github.com/Dorothy-santos/launchbox-premium",
     "cover": "https://avatars.githubusercontent.com/u/373980225?v=4",
     "description": "Launchbox Premium is a game launcher and library manager for Windows. Includes emulator frontend integration, box art scraping and Big Box controller navigation."
+  },
+  {
+    "name": "fm1-base",
+    "slug": "fm1-base",
+    "creator": "tidelands",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/tidelands/fm1-base",
+    "cover": "https://avatars.githubusercontent.com/u/374343819?v=4",
+    "description": "An MPL-2.0 base and template for M-VAVE FM-1 firmware, on felucca-bsp: platform, host simulator, browser emulator, Bluetooth MIDI, WiFi, USB audio"
+  },
+  {
+    "name": "BMW-CIC-Emulator",
+    "slug": "bmw-cic-emulator",
+    "creator": "chavder-1st",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/chavder-1st/BMW-CIC-Emulator",
+    "cover": "https://avatars.githubusercontent.com/u/92219935?v=4",
+    "description": "Chavder CIC is an independent BMW CIC desktop simulator for Apple silicon Macs. Explore the menus, simulate vehicle data and test optional JSON extensions. No firmware or vehicle connection required."
   }
 ]
