@@ -47218,5 +47218,135 @@
     "url": "https://github.com/horvath456/neo98",
     "cover": "https://avatars.githubusercontent.com/u/41924677?v=4",
     "description": "Windows 98 programs and games on your Apple Silicon Mac and on Linux"
+  },
+  {
+    "name": "tinydroid",
+    "slug": "tinydroid",
+    "creator": "sgelas",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/sgelas/tinydroid",
+    "cover": "https://avatars.githubusercontent.com/u/201417578?v=4",
+    "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+  },
+  {
+    "name": "K3XPC",
+    "slug": "k3xpc",
+    "creator": "dodoflump",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/dodoflump/K3XPC",
+    "cover": "https://avatars.githubusercontent.com/u/57812607?v=4",
+    "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files."
+  },
+  {
+    "name": "fab-agon-emulator",
+    "slug": "fab-agon-emulator",
+    "creator": "AgonCommunity",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/AgonCommunity/fab-agon-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/374643985?v=4",
+    "description": "Agon Light, Agon Light 2, Agon Console8 Emulator for Linux, Windows, Mac, any system with SDL3"
+  },
+  {
+    "name": "86box-latest",
+    "slug": "86box-latest",
+    "creator": "guptafeng41",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/guptafeng41/86box-latest",
+    "cover": "https://avatars.githubusercontent.com/u/373975123?v=4",
+    "description": "86Box Latest is maintained by the 86Box project as an open-source PC emulator for Windows, with cycle-accurate 8086 through Pentium support and emulated sound cards and video adapters."
+  },
+  {
+    "name": "bluestacks-10-x64",
+    "slug": "bluestacks-10-x64",
+    "creator": "pandeykyle79",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/pandeykyle79/bluestacks-10-x64",
+    "cover": "https://avatars.githubusercontent.com/u/373970349?v=4",
+    "description": "Bluestacks 10 X64 is an Android emulator that runs mobile apps and games in a virtualized environment on Windows PCs."
+  },
+  {
+    "name": "visual-boy-advance-m",
+    "slug": "visual-boy-advance-m",
+    "creator": "Deepakd2005",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Deepakd2005/visual-boy-advance-m",
+    "cover": "https://avatars.githubusercontent.com/u/373970707?v=4",
+    "description": "Visual Boy Advance M; Game Boy Advance emulator for the Windows desktop; save states, cheat codes and link cable support, plus cartridge save backup. Retro handheld players."
+  },
+  {
+    "name": "parallels-desktop-20-business",
+    "slug": "parallels-desktop-20-business",
+    "creator": "raindeep445",
+    "version": "...",
+    "console": "Nintendo Entertainment System",
+    "url": "https://github.com/raindeep445/parallels-desktop-20-business",
+    "cover": "https://avatars.githubusercontent.com/u/373989110?v=4",
+    "description": "Parallels Desktop 20 Business is a virtualization tool for running Windows and other OSes on Mac. Supports macOS and Windows VM management, snapshot rollback and IT license deployment tools."
+  },
+  {
+    "name": "Free-Fire-PC-Panel-OB56-Emulator-Bypass-No-Recoil-Headshot-ESP",
+    "slug": "free-fire-pc-panel-ob56-emulator-bypass-no-recoil-headshot-esp",
+    "creator": "ShipperPortico",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/ShipperPortico/Free-Fire-PC-Panel-OB56-Emulator-Bypass-No-Recoil-Headshot-ESP",
+    "cover": "https://avatars.githubusercontent.com/u/335902609?v=4",
+    "description": "Free Fire PC Panel OB56 emulator bypass BlueStacks 5 Lite Emulator MSI App Player no recoil headshot assist red enemy ESP chams anti-ban OB56"
+  },
+  {
+    "name": "360Bones",
+    "slug": "360bones",
+    "creator": "aedurappa",
+    "version": "...",
+    "console": "Nintendo Entertainment System",
+    "url": "https://github.com/aedurappa/360Bones",
+    "cover": "https://avatars.githubusercontent.com/u/317636075?v=4",
+    "description": "XBOX 360 emulator"
+  },
+  {
+    "name": "Beige",
+    "slug": "beige",
+    "creator": "BeigeEmu",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/BeigeEmu/Beige",
+    "cover": "https://avatars.githubusercontent.com/u/352199900?v=4",
+    "description": "An emulator of x86 machines for Windows, Linux, macOS and Haiku. "
+  },
+  {
+    "name": "ub3bij-rt950-emulator",
+    "slug": "ub3bij-rt950-emulator",
+    "creator": "ARKIVE-SU",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/ARKIVE-SU/ub3bij-rt950-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/266071470?v=4",
+    "description": "UB3BIJ RT-950 Pro Emulator — run unmodified Radtel RT-950 Pro firmware on your PC (Renode). Stock, Ferrite, Hiram, PocketFox FT8. 0BSD. Work in progress."
+  },
+  {
+    "name": "bloodyhell",
+    "slug": "bloodyhell",
+    "creator": "sendilkumarn",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/sendilkumarn/bloodyhell",
+    "cover": "https://avatars.githubusercontent.com/u/12471122?v=4",
+    "description": "A terminal emulator written in Blood — palettes drawn from real heme chemistry and a cursor that beats at 72 bpm. Inspired by Ghostty. An experiment, not a product: use at your own risk."
+  },
+  {
+    "name": "Beautiful-Katamari-REX360-Recomp",
+    "slug": "beautiful-katamari-rex360-recomp",
+    "creator": "JK-4799",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/JK-4799/Beautiful-Katamari-REX360-Recomp",
+    "cover": "https://avatars.githubusercontent.com/u/113476571?v=4",
+    "description": "Static Windows recomp of Beautiful Katamari (Xbox 360, USA). Main release contains the game in Beautiful Katamari REX360 Recomp 1.0, along with a folder containing the code generated to make this build for community improvement! Screen has common emulator glitch where the left side is blacked out on menus until an option is selected"
   }
 ]
