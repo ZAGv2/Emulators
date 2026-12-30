@@ -47368,5 +47368,25 @@
     "url": "https://github.com/Badger-projects/Retro-Online",
     "cover": "https://avatars.githubusercontent.com/u/375343516?v=4",
     "description": "Frontend multi-consola libretro para Nintendo Switch 2 (kaiHEN) y Switch 1 (Atmosphere): 14 sistemas, GameCube via Dolphin NX, netplay, Game Link/LDN, FTP y MTP."
+  },
+  {
+    "name": "hardwire",
+    "slug": "hardwire",
+    "creator": "Keven-Crick",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Keven-Crick/hardwire",
+    "cover": "https://avatars.githubusercontent.com/u/317700255?v=4",
+    "description": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases."
+  },
+  {
+    "name": "Geardox",
+    "slug": "geardox",
+    "creator": "drhelius",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/drhelius/Geardox",
+    "cover": "https://avatars.githubusercontent.com/u/863613?v=4",
+    "description": "MS-DOS, 386, 486 and Pentium PC emulator and debugger with embedded MCP server for macOS, Windows, Linux, BSD and RetroArch."
   }
 ]
