@@ -47608,5 +47608,45 @@
     "url": "https://github.com/benskuproo/bemu80",
     "cover": "https://avatars.githubusercontent.com/u/104223887?v=4",
     "description": "Z80 emulator written in C"
+  },
+  {
+    "name": "SaveBridge-Wii",
+    "slug": "savebridge-wii",
+    "creator": "doglog18",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/doglog18/SaveBridge-Wii",
+    "cover": "https://avatars.githubusercontent.com/u/375296004?v=4",
+    "description": "Back up, restore and migrate game saves and Miis on Nintendo Wii and Dolphin Emulator. Wii homebrew with backup verification, rollback and Mii slot preservation. Tested in Dolphin with emulated SD storage. Experimental public beta."
+  },
+  {
+    "name": "PCSX2",
+    "slug": "pcsx2",
+    "creator": "PCSX-2",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/PCSX-2/PCSX2",
+    "cover": "https://avatars.githubusercontent.com/u/193019354?v=4",
+    "description": "PCSX2 v2.9.276 open-source PlayStation 2 emulator companion in C++20 with Vulkan and Direct3D 12 upscaling, widescreen patches, memory card profiles, and BIOS verification."
+  },
+  {
+    "name": "WEPES-PS2-WidescreenPatch",
+    "slug": "wepes-ps2-widescreenpatch",
+    "creator": "NikoLiberty4",
+    "version": "...",
+    "console": "PlayStation 2",
+    "url": "https://github.com/NikoLiberty4/WEPES-PS2-WidescreenPatch",
+    "cover": "https://avatars.githubusercontent.com/u/56940109?v=4",
+    "description": "Unofficial 16:9 widescreen patches for the PS2 versions of Pro Evolution Soccer and Winning Eleven, for the PCSX2 and ARMSX2 emulators."
+  },
+  {
+    "name": "PS2-PS3-PS4-PS5-Controller-for-Android-to-Windows-and-Mac",
+    "slug": "ps2-ps3-ps4-ps5-controller-for-android-to-windows-and-mac",
+    "creator": "TAKSSHINAMOORTHY",
+    "version": "...",
+    "console": "PlayStation 2",
+    "url": "https://github.com/TAKSSHINAMOORTHY/PS2-PS3-PS4-PS5-Controller-for-Android-to-Windows-and-Mac",
+    "cover": "https://avatars.githubusercontent.com/u/124943331?v=4",
+    "description": "OmniPad turns Android into a Bluetooth controller for Windows and Mac. Play PS2 games in PCSX2 with a custom joystick layout. See the PS3, PS4 and PS5 compatibility guide for computer games and emulators. No direct console pairing."
   }
 ]
