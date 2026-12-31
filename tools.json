@@ -47388,5 +47388,225 @@
     "url": "https://github.com/drhelius/Geardox",
     "cover": "https://avatars.githubusercontent.com/u/863613?v=4",
     "description": "MS-DOS, 386, 486 and Pentium PC emulator and debugger with embedded MCP server for macOS, Windows, Linux, BSD and RetroArch."
+  },
+  {
+    "name": "demul-arcade",
+    "slug": "demul-arcade",
+    "creator": "sanddebug2004",
+    "version": "...",
+    "console": "Arcade",
+    "url": "https://github.com/sanddebug2004/demul-arcade",
+    "cover": "https://avatars.githubusercontent.com/u/373967098?v=4",
+    "description": "Demul Arcade packages the demul emulator core for Windows arcade and Dreamcast hobbyists, with per-game ROM configuration and input mapping for Naomi and Atomiswave cabinets."
+  },
+  {
+    "name": "scummvm-2-10",
+    "slug": "scummvm-2-10",
+    "creator": "WorksTech9659",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/WorksTech9659/scummvm-2-10",
+    "cover": "https://avatars.githubusercontent.com/u/373975599?v=4",
+    "description": "ScummVM 2.10 is a game engine interpreter that runs classic point-and-click adventure games on modern hardware by replacing their original executables."
+  },
+  {
+    "name": "smart-gaga-emulator",
+    "slug": "smart-gaga-emulator",
+    "creator": "maheshflores234",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/maheshflores234/smart-gaga-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/373981828?v=4",
+    "description": "Runs Android apps and games in a virtualized phone environment on Windows with the Smart Gaga Emulator."
+  },
+  {
+    "name": "mednafen-portable",
+    "slug": "mednafen-portable",
+    "creator": "BETTYKORKMAZ",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/BETTYKORKMAZ/mednafen-portable",
+    "cover": "https://avatars.githubusercontent.com/u/373985829?v=4",
+    "description": "Mednafen Portable is a packaged build of the multi-system emulator that runs classic console games from a single self-contained folder."
+  },
+  {
+    "name": "vmware-workstation-player-17",
+    "slug": "vmware-workstation-player-17",
+    "creator": "WorksLogicWind554",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/WorksLogicWind554/vmware-workstation-player-17",
+    "cover": "https://avatars.githubusercontent.com/u/373980768?v=4",
+    "description": "VMware Workstation Player 17 is a desktop virtualization app for running virtual machines on Windows. Supports multiple guest OS isolation, snapshot rollback and bridged or NAT networking."
+  },
+  {
+    "name": "ldplayer-4-5-android7",
+    "slug": "ldplayer-4-5-android7",
+    "creator": "firehawkbranch",
+    "version": "...",
+    "console": "Android",
+    "url": "https://github.com/firehawkbranch/ldplayer-4-5-android7",
+    "cover": "https://avatars.githubusercontent.com/u/373972728?v=4",
+    "description": "For Android developers testing apps on older OS builds, LDPlayer 4.5 is the Windows emulator that runs an Android 7 virtual device for app testing."
+  },
+  {
+    "name": "nox-app-player-8",
+    "slug": "nox-app-player-8",
+    "creator": "chengb11",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/chengb11/nox-app-player-8",
+    "cover": "https://avatars.githubusercontent.com/u/373982519?v=4",
+    "description": "Nox App Player 8 provides the Nox developer team's Android emulator for Windows users, with multi-instance management and keyboard mapping for running mobile apps on desktop."
+  },
+  {
+    "name": "zsnes-win-portable",
+    "slug": "zsnes-win-portable",
+    "creator": "albertkorkmaz",
+    "version": "...",
+    "console": "Nintendo Entertainment System",
+    "url": "https://github.com/albertkorkmaz/zsnes-win-portable",
+    "cover": "https://avatars.githubusercontent.com/u/373983539?v=4",
+    "description": "Zsnes Win Portable packages the classic SNES emulator as a self-contained Windows build, with no install required and settings stored alongside the executable."
+  },
+  {
+    "name": "qemu-manager-pro",
+    "slug": "qemu-manager-pro",
+    "creator": "timurxie",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/timurxie/qemu-manager-pro",
+    "cover": "https://avatars.githubusercontent.com/u/373969370?v=4",
+    "description": "Qemu Manager Pro is a virtual machine management tool for Windows. Includes VM creation and cloning, snapshot management, and per-VM hardware configuration."
+  },
+  {
+    "name": "ppsspp-gold-1-18",
+    "slug": "ppsspp-gold-1-18",
+    "creator": "nadezhdahuang2005",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/nadezhdahuang2005/ppsspp-gold-1-18",
+    "cover": "https://avatars.githubusercontent.com/u/373966967?v=4",
+    "description": "PPSSPP Gold 1.18 is a PlayStation Portable emulator that runs PSP games on Windows at higher resolution than the original hardware."
+  },
+  {
+    "name": "parallels-access-6",
+    "slug": "parallels-access-6",
+    "creator": "madisong4152",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/madisong4152/parallels-access-6",
+    "cover": "https://avatars.githubusercontent.com/u/373970975?v=4",
+    "description": "Parallels Access 6; remote desktop access tool for the Windows desktop; app-based remote control, file transfer and multi-monitor support. IT admins and remote workers."
+  },
+  {
+    "name": "andyroid-emulator",
+    "slug": "andyroid-emulator",
+    "creator": "SouthNet1989",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/SouthNet1989/andyroid-emulator",
+    "cover": "https://avatars.githubusercontent.com/u/373984271?v=4",
+    "description": "Andyroid is an Android emulator that runs Android apps and games on Windows using a virtualized device with keyboard and mouse mapping."
+  },
+  {
+    "name": "pcsx-redux-launcher",
+    "slug": "pcsx-redux-launcher",
+    "creator": "CoolNet2000",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/CoolNet2000/pcsx-redux-launcher",
+    "cover": "https://avatars.githubusercontent.com/u/373972015?v=4",
+    "description": "Pcsx Redux Launcher is a front-end launcher for the PCSX Redux PlayStation emulator on Windows. Includes per-game settings profiles, cover art library browsing and controller config management."
+  },
+  {
+    "name": "virtualhere-usb-server-5",
+    "slug": "virtualhere-usb-server-5",
+    "creator": "nabilmedia",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/nabilmedia/virtualhere-usb-server-5",
+    "cover": "https://avatars.githubusercontent.com/u/373977057?v=4",
+    "description": "VirtualHere USB Server 5 is Windows software that shares USB devices over a network so remote machines can use them as if plugged in locally."
+  },
+  {
+    "name": "vagrant-desktop-2",
+    "slug": "vagrant-desktop-2",
+    "creator": "dedzi1987",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/dedzi1987/vagrant-desktop-2",
+    "cover": "https://avatars.githubusercontent.com/u/373983373?v=4",
+    "description": "Vagrant Desktop 2 is a local virtual machine manager that builds and runs reproducible development environments from a single configuration file."
+  },
+  {
+    "name": "iBolo64",
+    "slug": "ibolo64",
+    "creator": "git9976",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/git9976/iBolo64",
+    "cover": "https://avatars.githubusercontent.com/u/375189368?v=4",
+    "description": "Run iOS on Windows without a virtual machine"
+  },
+  {
+    "name": "Yakuza-Dead-Souls-Recomp",
+    "slug": "yakuza-dead-souls-recomp",
+    "creator": "IvanBarbosaFilho",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+    "cover": "https://avatars.githubusercontent.com/u/185492043?v=4",
+    "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826)."
+  },
+  {
+    "name": "bloody-boy",
+    "slug": "bloody-boy",
+    "creator": "Adolanium",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Adolanium/bloody-boy",
+    "cover": "https://avatars.githubusercontent.com/u/94890352?v=4",
+    "description": "Bloody Boy is a native Windows emulator for Game Boy, Game Boy Color and Game Boy Advance, written in Blood."
+  },
+  {
+    "name": "Bubilator88",
+    "slug": "bubilator88",
+    "creator": "bubio",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/bubio/Bubilator88",
+    "cover": "https://avatars.githubusercontent.com/u/78299054?v=4",
+    "description": "NEC PC-8801 emulator for macOS — written almost entirely by AI      "
+  },
+  {
+    "name": "OceanBlast",
+    "slug": "oceanblast",
+    "creator": "Vashiel",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Vashiel/OceanBlast",
+    "cover": "https://avatars.githubusercontent.com/u/8843265?v=4",
+    "description": "Open-source Nikko digiBLAST (Samsung S3C2410A / ARM920T) emulator with x86-64 JIT, FPA11 hardware float execution, and Windows/Linux SDL2 support"
+  },
+  {
+    "name": "beyond-emulation",
+    "slug": "beyond-emulation",
+    "creator": "beyond-emulation",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/beyond-emulation/beyond-emulation",
+    "cover": "https://avatars.githubusercontent.com/u/374316255?v=4",
+    "description": "Old DOS games run unchanged on a modified DOSBox-X inside one Windows program, with today's controls, a sharper picture, saving anywhere and an AI-linked companion window (in work). First: Flames of Freedom (Midwinter II, 1991). Prototype; bring your own copy."
+  },
+  {
+    "name": "bemu80",
+    "slug": "bemu80",
+    "creator": "benskuproo",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/benskuproo/bemu80",
+    "cover": "https://avatars.githubusercontent.com/u/104223887?v=4",
+    "description": "Z80 emulator written in C"
   }
 ]
