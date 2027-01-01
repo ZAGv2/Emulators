@@ -47648,5 +47648,45 @@
     "url": "https://github.com/TAKSSHINAMOORTHY/PS2-PS3-PS4-PS5-Controller-for-Android-to-Windows-and-Mac",
     "cover": "https://avatars.githubusercontent.com/u/124943331?v=4",
     "description": "OmniPad turns Android into a Bluetooth controller for Windows and Mac. Play PS2 games in PCSX2 with a custom joystick layout. See the PS3, PS4 and PS5 compatibility guide for computer games and emulators. No direct console pairing."
+  },
+  {
+    "name": "MHForever",
+    "slug": "mhforever",
+    "creator": "Mango77x",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Mango77x/MHForever",
+    "cover": "https://avatars.githubusercontent.com/u/133111943?v=4",
+    "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2, Freedom Unite and Portable 3rd (PSP), Dos (PS2), 4 Ultimate and 4G (3DS). No emulator. Bring your own copy."
+  },
+  {
+    "name": "velocitty",
+    "slug": "velocitty",
+    "creator": "valvesky",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/valvesky/velocitty",
+    "cover": "https://avatars.githubusercontent.com/u/71784638?v=4",
+    "description": "⚡ Simple fast terminal emulator for Windows and Linux."
+  },
+  {
+    "name": "yuzu-mainline-1800",
+    "slug": "yuzu-mainline-1800",
+    "creator": "janicearaujo",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/janicearaujo/yuzu-mainline-1800",
+    "cover": "https://avatars.githubusercontent.com/u/373966322?v=4",
+    "description": "For Switch emulator users, Yuzu Mainline 1800 is the open-source emulator build that runs Nintendo Switch games on Windows and Linux desktops."
+  },
+  {
+    "name": "essplode",
+    "slug": "essplode",
+    "creator": "essplodeapp",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/essplodeapp/essplode",
+    "cover": "https://avatars.githubusercontent.com/u/375058582?v=4",
+    "description": "Run Windows XP, Vista, 7, 10 and 11, Linux and Haiku on Apple Silicon Macs. A fast x86-64 emulator with its own 3D graphics driver."
   }
 ]
