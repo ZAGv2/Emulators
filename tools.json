@@ -47718,5 +47718,15 @@
     "url": "https://github.com/noerdk/fm1-brick",
     "cover": "https://avatars.githubusercontent.com/u/10813129?v=4",
     "description": "M-VAVE FM-1 synth firmwares in real time on the TrimUI Brick (KNULLI): an ARM64 translating engine and a Brick port, built on fm1-emu. No firmware included."
+  },
+  {
+    "name": "ArkCORE-NG",
+    "slug": "arkcore-ng",
+    "creator": "sergewinters",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/sergewinters/ArkCORE-NG",
+    "cover": "https://avatars.githubusercontent.com/u/906672?v=4",
+    "description": "Cataclysm 4.3.4 emulator.. with archeology.."
   }
 ]
