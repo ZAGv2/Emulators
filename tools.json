@@ -47688,5 +47688,35 @@
     "url": "https://github.com/essplodeapp/essplode",
     "cover": "https://avatars.githubusercontent.com/u/375058582?v=4",
     "description": "Run Windows XP, Vista, 7, 10 and 11, Linux and Haiku on Apple Silicon Macs. A fast x86-64 emulator with its own 3D graphics driver."
+  },
+  {
+    "name": "jambukit.web",
+    "slug": "jambukit-web",
+    "creator": "oddengine",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/oddengine/jambukit.web",
+    "cover": "https://avatars.githubusercontent.com/u/8347338?v=4",
+    "description": "This is not only an HTML5 FLV Player, but also a WebRTC, IM SDK, and FC/NES emulator."
+  },
+  {
+    "name": "solstice",
+    "slug": "solstice",
+    "creator": "solstice-project",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/solstice-project/solstice",
+    "cover": "https://avatars.githubusercontent.com/u/360898154?v=4",
+    "description": "A System/38, CISC, and RISC AS/400 emulator"
+  },
+  {
+    "name": "fm1-brick",
+    "slug": "fm1-brick",
+    "creator": "noerdk",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/noerdk/fm1-brick",
+    "cover": "https://avatars.githubusercontent.com/u/10813129?v=4",
+    "description": "M-VAVE FM-1 synth firmwares in real time on the TrimUI Brick (KNULLI): an ARM64 translating engine and a Brick port, built on fm1-emu. No firmware included."
   }
 ]
