@@ -47738,5 +47738,15 @@
     "url": "https://github.com/Javakios/ps5-adaptive-triggers-bluetooth",
     "cover": "https://avatars.githubusercontent.com/u/90853664?v=4",
     "description": "Adaptive triggers for PS5 DualSense controllers over Bluetooth in any PC game or emulator. Windows, no drivers."
+  },
+  {
+    "name": "superdream",
+    "slug": "superdream",
+    "creator": "achimala",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/achimala/superdream",
+    "cover": "https://avatars.githubusercontent.com/u/1448366?v=4",
+    "description": "An iOS emulator that gives classic games modern graphics."
   }
 ]
