@@ -47728,5 +47728,15 @@
     "url": "https://github.com/sergewinters/ArkCORE-NG",
     "cover": "https://avatars.githubusercontent.com/u/906672?v=4",
     "description": "Cataclysm 4.3.4 emulator.. with archeology.."
+  },
+  {
+    "name": "ps5-adaptive-triggers-bluetooth",
+    "slug": "ps5-adaptive-triggers-bluetooth",
+    "creator": "Javakios",
+    "version": "...",
+    "console": "Multi Platform",
+    "url": "https://github.com/Javakios/ps5-adaptive-triggers-bluetooth",
+    "cover": "https://avatars.githubusercontent.com/u/90853664?v=4",
+    "description": "Adaptive triggers for PS5 DualSense controllers over Bluetooth in any PC game or emulator. Windows, no drivers."
   }
 ]
